@@ -1,16 +1,77 @@
 {
- "updatedISO": "2026-12-01T02:24:08+00:00",
+ "updatedISO": "2026-12-01T21:21:22+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
-  "The Fwoosh",
   "Toy Habits",
   "Action Figure Insider"
  ],
- "sourcesFailed": [],
+ "sourcesFailed": [
+  "The Fwoosh: HTTP 500"
+ ],
  "items": [
+  {
+   "title": "Four Horsemen Studios Graveyard Zombies Rocker & Worker Figures Available Now",
+   "url": "https://toyhypeusa.com/2026/12/01/four-horsemen-studios-graveyard-zombies-rocker-worker-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=four-horsemen-studios-graveyard-zombies-rocker-worker-figures-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-01T20:57:04+00:00"
+  },
+  {
+   "title": "Four Horsemen Studios – Infinite Legions Arkhan the Cruel & Aksana the Inquisitor Figures Available Now",
+   "url": "https://toyhypeusa.com/2026/12/01/four-horsemen-studios-infinite-legions-arkhan-the-cruel-aksana-the-inquisitor-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=four-horsemen-studios-infinite-legions-arkhan-the-cruel-aksana-the-inquisitor-figures-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-01T20:15:23+00:00"
+  },
+  {
+   "title": "Hasbro G.I. Joe Classified Series 6″ Malcom “Deep Six” Willoughby Figure Review",
+   "url": "https://toyhypeusa.com/2026/12/01/hasbro-gijoe-classified-series-malcom-deep-six-willoughby-figure/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-gijoe-classified-series-malcom-deep-six-willoughby-figure",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-01T19:55:05+00:00"
+  },
+  {
+   "title": "Formo Toys Warriors of the Galaxy Wave 4 Preorder",
+   "url": "https://toyhabits.com/formo-toys-warriors-of-the-galaxy-wave-4-preorder/",
+   "source": "Toy Habits",
+   "iso": "2026-12-01T18:00:29+00:00"
+  },
+  {
+   "title": "Entertainment Earth Offers Holiday Sale For December 2026 With $25 Off When You Spend $125",
+   "url": "https://toyhypeusa.com/2026/12/01/ee-offers-holiday-sale-for-december-2026-with-25-off-when-you-spend-125/?utm_source=rss&utm_medium=rss&utm_campaign=ee-offers-holiday-sale-for-december-2026-with-25-off-when-you-spend-125",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-01T16:39:13+00:00"
+  },
+  {
+   "title": "Clash of the Titans (1981) 4K by Arrow Video Review",
+   "url": "https://www.actionfigureinsider.com/clash-of-the-titans-1981-4k-by-arrow-video-review/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-01T16:12:29+00:00"
+  },
+  {
+   "title": "BOXLUNCH BRINGS A EUROPEAN-INSPIRED HOLIDAY MARKET TO LIFE IN NEW YORK CITY",
+   "url": "https://www.actionfigureinsider.com/boxlunch-brings-a-european-inspired-holiday-market-to-life-in-new-york-city/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-01T15:00:59+00:00"
+  },
+  {
+   "title": "Masters of the Universe – Mondo King Hiss Figure",
+   "url": "https://www.toyark.com/2026/12/01/masters-of-the-universe-mondo-king-hiss-figure-603257",
+   "source": "The Toyark",
+   "iso": "2026-12-01T12:52:34+00:00"
+  },
+  {
+   "title": "FiGGYZ Reveals Five Nights at Freddy’s Box Set 1",
+   "url": "https://www.actionfigureinsider.com/figgyz-reveals-five-nights-at-freddys-box-set-1/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-01T12:00:29+00:00"
+  },
+  {
+   "title": "MOTU Origins Shadow Beast Build-A-Figure Wave 1 Amazon Preorders",
+   "url": "https://toyhabits.com/motu-origins-shadow-beast-build-a-figure-wave-1-amazon-preorders/",
+   "source": "Toy Habits",
+   "iso": "2026-12-01T02:46:32+00:00"
+  },
   {
    "title": "Mondo Masters of the Universe King Hiss One Sixth Scale Figure Preorder & Official Images",
    "url": "https://toyhabits.com/mondo-masters-of-the-universe-king-hiss-one-sixth-scale-figure-preorder-official-images/",
@@ -220,70 +281,10 @@
    "url": "https://toyhypeusa.com/2026/11/28/hasbro-g-i-joe-classified-series-mars-snake-battle-suit-figure-now-63/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-g-i-joe-classified-series-mars-snake-battle-suit-figure-now-63",
    "source": "Toy Hype USA",
    "iso": "2026-11-28T17:42:51+00:00"
-  },
-  {
-   "title": "Hubcap and Bug Bite Transformers Missing Link Figures Teased by Takara Tomy",
-   "url": "https://toyhabits.com/hubcap-and-bug-bite-transformers-missing-link-figures-teased-by-takara-tomy/",
-   "source": "Toy Habits",
-   "iso": "2026-11-28T14:04:55+00:00"
-  },
-  {
-   "title": "The Loyal Subjects M.A.S.K. Wave 2 Figures & Vehicles Available Now (Update 2)",
-   "url": "https://toyhypeusa.com/2026/11/27/the-loyal-subjects-mask-wave-2-figures-vehicles-available-now-update-2/?utm_source=rss&utm_medium=rss&utm_campaign=the-loyal-subjects-mask-wave-2-figures-vehicles-available-now-update-2",
-   "source": "Toy Hype USA",
-   "iso": "2026-11-28T03:52:53+00:00"
-  },
-  {
-   "title": "BigBadToyStore Adds ToyHypeUSA’s Shopping Suggestions To Collector-Curated Holiday Favorites",
-   "url": "https://toyhypeusa.com/2026/11/27/bbts-adds-toyhypeusa-to-collector-curated-holiday-favorites/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-adds-toyhypeusa-to-collector-curated-holiday-favorites",
-   "source": "Toy Hype USA",
-   "iso": "2026-11-28T00:22:09+00:00"
-  },
-  {
-   "title": "WWE LJN Superstars Wave 7 Cage Match Ring and Steiner Brothers Target Exclusive Preorders",
-   "url": "https://toyhabits.com/wwe-ljn-superstars-wave-7-cage-match-ring-and-steiner-brothers-target-exclusive-preorders/",
-   "source": "Toy Habits",
-   "iso": "2026-11-27T19:04:59+00:00"
-  },
-  {
-   "title": "BigBadToyStore – Black Friday Sales For November 2026 (More Items Added!) & Mythic Legions Sale",
-   "url": "https://toyhypeusa.com/2026/11/27/bigbadtoystore-black-friday-sales-for-november-2026-more-items-added-mythic-legions-sale/?utm_source=rss&utm_medium=rss&utm_campaign=bigbadtoystore-black-friday-sales-for-november-2026-more-items-added-mythic-legions-sale",
-   "source": "Toy Hype USA",
-   "iso": "2026-11-27T19:01:55+00:00"
-  },
-  {
-   "title": "LEGO Brings the Atlassian Williams FW48 F1® Race Car to Brick Form",
-   "url": "https://bleedingcool.com/collectibles/lego-brings-the-atlassian-williams-fw48-f1-race-car-to-brick-form/",
-   "source": "Bleeding Cool",
-   "iso": "2026-11-27T18:53:08+00:00"
-  },
-  {
-   "title": "Playmates Toys Teenage Mutant Ninja Turtles Classic Sewer Pipe Playset Now $63 For Black Friday 2026",
-   "url": "https://toyhypeusa.com/2026/11/27/playmates-toys-tmnt-classic-sewer-pipe-playset-now-63-for-black-friday-2026/?utm_source=rss&utm_medium=rss&utm_campaign=playmates-toys-tmnt-classic-sewer-pipe-playset-now-63-for-black-friday-2026",
-   "source": "Toy Hype USA",
-   "iso": "2026-11-27T18:43:34+00:00"
-  },
-  {
-   "title": "Super7 2026 Black Friday Sale & Doorbusters",
-   "url": "https://toyhabits.com/super7-2026-black-friday-sale-doorbusters/",
-   "source": "Toy Habits",
-   "iso": "2026-11-27T18:38:00+00:00"
-  },
-  {
-   "title": "Entertainment Earth Black Friday 2026 – BOGO 50% Off",
-   "url": "https://www.toyark.com/2026/11/27/entertainment-earth-black-friday-2026-bogo-50-off-603247",
-   "source": "The Toyark",
-   "iso": "2026-11-27T18:35:22+00:00"
-  },
-  {
-   "title": "LEGO Makes a Splash with New Marvel Rivals Jeff the Land Shark",
-   "url": "https://bleedingcool.com/collectibles/lego-makes-a-splash-with-new-marvel-rivals-jeff-the-land-shark/",
-   "source": "Bleeding Cool",
-   "iso": "2026-11-27T17:52:08+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-01T02:24:08+00:00",
+  "updatedISO": "2026-12-01T21:21:22+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
