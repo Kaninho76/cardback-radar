@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-04T19:11:02+00:00",
+ "updatedISO": "2026-12-05T01:53:48+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,36 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "GI Joe the Movie 40th Anniversary Retro Cardback In Hand Images",
+   "url": "https://toyhabits.com/gi-joe-the-movie-40th-anniversary-retro-cardback-in-hand-images/",
+   "source": "Toy Habits",
+   "iso": "2026-12-05T01:49:52+00:00"
+  },
+  {
+   "title": "GI Joe Classified Series CCXP 2026 Panel Reveals",
+   "url": "https://toyhabits.com/gi-joe-classified-series-ccxp-2026-panel-reveals/",
+   "source": "Toy Habits",
+   "iso": "2026-12-04T22:46:41+00:00"
+  },
+  {
+   "title": "Hasbro Pulse CCXP Brazil Comic Con 2026 Preorders",
+   "url": "https://toyhabits.com/hasbro-pulse-ccxp-brazil-comic-con-2026-preorders/",
+   "source": "Toy Habits",
+   "iso": "2026-12-04T21:47:55+00:00"
+  },
+  {
+   "title": "REVIEW: Marvel Legends Mole Man & Moloids Deluxe Figure (Fantastic 4)",
+   "url": "https://marveltoynews.com/review-marvel-legends-mole-man-moloids-deluxe-figure-fantastic-4/",
+   "source": "Marvel Toy News",
+   "iso": "2026-12-04T21:13:33+00:00"
+  },
+  {
+   "title": "It's Double the Trouble with LEGO BrickHeadz New Experiment 626 Set",
+   "url": "https://bleedingcool.com/collectibles/its-double-the-trouble-with-lego-brickheadz-new-experiment-626-set/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-04T19:23:09+00:00"
+  },
   {
    "title": "Entertainment Earth News – Cyber Week Sales, WWE, Batman, Transformers, Dune, Sam & Max, Marvel & DC Super Powers",
    "url": "https://toyhypeusa.com/2026/12/04/ee-cyber-week-sales-wwe-batman-transformers-dune-sam-max-marvel-dc-super-powers/?utm_source=rss&utm_medium=rss&utm_campaign=ee-cyber-week-sales-wwe-batman-transformers-dune-sam-max-marvel-dc-super-powers",
@@ -251,113 +281,83 @@
    "url": "https://toyhypeusa.com/2026/12/02/hasbro-gijoe-classified-series-retro-collection-anthony-flash-gambello-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-gijoe-classified-series-retro-collection-anthony-flash-gambello-figure-review",
    "source": "Toy Hype USA",
    "iso": "2026-12-02T21:43:15+00:00"
-  },
-  {
-   "title": "@Hasbro Announces Film-Inspired “Voltron” Collectibles",
-   "url": "https://www.actionfigureinsider.com/hasbro-announces-film-inspired-voltron-collectibles/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-02T21:07:28+00:00"
-  },
-  {
-   "title": "BigBadToyStore Offers 20% Off The Order of the Crimson Moon Sale For Cyber Week 2026",
-   "url": "https://toyhypeusa.com/2026/12/02/bbts-offers-20-off-the-order-of-the-crimson-moon-sale-for-cyber-week-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-offers-20-off-the-order-of-the-crimson-moon-sale-for-cyber-week-2026",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-02T19:38:37+00:00"
-  },
-  {
-   "title": "Return to Arrakis with LEGO Icons' Dune: Shai-Hulud Sandworm",
-   "url": "https://bleedingcool.com/collectibles/return-to-arrakis-with-lego-icons-dune-shai-hulud-sandworm/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-02T19:22:08+00:00"
-  },
-  {
-   "title": "Hasbro Film-Inspired Voltron Collectibles Figures Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/02/hasbro-film-inspired-voltron-collectibles-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-film-inspired-voltron-collectibles-figures-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-02T18:58:43+00:00"
-  },
-  {
-   "title": "Callsign Longbow Lancer In Hand Review",
-   "url": "https://toyhabits.com/callsign-longbow-lancer-in-hand-review/",
-   "source": "Toy Habits",
-   "iso": "2026-12-02T18:43:45+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-04T09:58:17+00:00",
+  "updatedISO": "2026-12-05T01:53:48+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
     "perDay": 2,
-    "change": 75
+    "change": 63
    },
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 63665,
-    "change": 37
+    "perDay": 62385,
+    "change": 29
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 2238,
-    "change": 11
+    "perDay": 2319,
+    "change": 16
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 146,
-    "change": 7
+    "perDay": 147,
+    "change": 8
+   },
+   {
+    "label": "G.I. Joe",
+    "article": "G.I._Joe",
+    "perDay": 549,
+    "change": 2
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 506,
-    "change": 1
-   },
-   {
-    "label": "Marvel Legends",
-    "article": "Marvel_Legends",
-    "perDay": 63,
+    "perDay": 502,
     "change": 0
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 847,
-    "change": 0
+    "perDay": 821,
+    "change": -3
    },
    {
-    "label": "G.I. Joe",
-    "article": "G.I._Joe",
-    "perDay": 534,
-    "change": -2
+    "label": "Marvel Legends",
+    "article": "Marvel_Legends",
+    "perDay": 60,
+    "change": -5
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1830,
-    "change": -9
+    "perDay": 1768,
+    "change": -12
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
     "perDay": 64,
-    "change": -30
+    "change": -29
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 1109,
-    "change": -45
+    "perDay": 1075,
+    "change": -47
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 3058,
-    "change": -46
+    "perDay": 2980,
+    "change": -48
    }
   ],
   "missed": []
