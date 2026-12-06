@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-05T19:21:48+00:00",
+ "updatedISO": "2026-12-06T01:44:59+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
+  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "BigBadWorkShop x Lone Coconut – Army Ants Armada Special Forces Team Jagged Tooth & Strike Force Team Snorklehead Character Pack Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/05/bigbadworkshop-x-lone-coconut-army-ants-armada-special-forces-team-jagged-tooth-strike-force-team-snorklehead-character-pack-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=bigbadworkshop-x-lone-coconut-army-ants-armada-special-forces-team-jagged-tooth-strike-force-team-snorklehead-character-pack-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-06T00:01:14+00:00"
+  },
   {
    "title": "LEGO Makes Its First Trip to Disney's Zootopia with New 2027 Set",
    "url": "https://bleedingcool.com/collectibles/lego-makes-its-first-trip-to-disneys-zootopia-with-new-2027-set/",
@@ -275,12 +281,6 @@
    "url": "https://bleedingcool.com/collectibles/return-to-middle-earth-with-new-lego-lord-of-the-rings-brickheadz/",
    "source": "Bleeding Cool",
    "iso": "2026-12-03T15:53:08+00:00"
-  },
-  {
-   "title": "BigBadToyStore News: Army Ants Armada, Cyber Week Deals, Warriors of the Galaxy, G.I. Joe, Warhammer & More",
-   "url": "https://toyhypeusa.com/2026/12/03/bbts-army-ants-armada-cyber-week-deals-warriors-of-the-galaxy-g-i-joe-warhammer/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-army-ants-armada-cyber-week-deals-warriors-of-the-galaxy-g-i-joe-warhammer",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-03T15:39:26+00:00"
   }
  ],
  "trends": {
