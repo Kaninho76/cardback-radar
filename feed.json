@@ -1,14 +1,14 @@
 {
- "updatedISO": "2026-12-06T01:44:59+00:00",
+ "updatedISO": "2026-12-06T10:30:52+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
@@ -284,80 +284,80 @@
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-05T19:21:48+00:00",
+  "updatedISO": "2026-12-06T10:30:52+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
     "perDay": 2,
-    "change": 63
+    "change": 44
    },
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 62385,
-    "change": 29
+    "perDay": 63835,
+    "change": 34
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 2319,
-    "change": 16
+    "perDay": 2373,
+    "change": 20
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 147,
+    "perDay": 148,
     "change": 8
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 549,
-    "change": 2
+    "perDay": 553,
+    "change": 3
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 502,
-    "change": 0
+    "perDay": 482,
+    "change": -5
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 821,
-    "change": -3
+    "perDay": 793,
+    "change": -6
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 60,
-    "change": -5
+    "perDay": 58,
+    "change": -9
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1768,
+    "perDay": 1752,
     "change": -12
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 64,
-    "change": -29
-   },
-   {
-    "label": "Kaiju",
-    "article": "Kaiju",
-    "perDay": 1075,
-    "change": -47
+    "perDay": 69,
+    "change": -24
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2980,
-    "change": -48
+    "perDay": 2890,
+    "change": -49
+   },
+   {
+    "label": "Kaiju",
+    "article": "Kaiju",
+    "perDay": 1039,
+    "change": -49
    }
   ],
   "missed": []
