@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-06T19:20:28+00:00",
+ "updatedISO": "2026-12-07T01:56:14+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,18 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Teenage Mutant Ninja Turtles Cowabunga Forever Classic 2 Packs In Stock on Target",
+   "url": "https://toyhabits.com/teenage-mutant-ninja-turtles-cowabunga-forever-classic-2-packs-in-stock-on-target/",
+   "source": "Toy Habits",
+   "iso": "2026-12-06T21:59:59+00:00"
+  },
+  {
+   "title": "MOTU Origins Shadow Beast Build-A-Figure Wave 2 Preorders",
+   "url": "https://toyhabits.com/motu-origins-shadow-beast-build-a-figure-wave-2-preorders/",
+   "source": "Toy Habits",
+   "iso": "2026-12-06T19:22:03+00:00"
+  },
   {
    "title": "Mattel Masters of the Universe: Origins Wave 2 Skeletor, Mer-Man & Man-E-Faces (Shadow Beast BAF) Figures Pre-Orders",
    "url": "https://toyhypeusa.com/2026/12/06/mattel-motu-origins-wave-2-skeletor-mer-man-man-e-faces-shadow-beast-baf-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-origins-wave-2-skeletor-mer-man-man-e-faces-shadow-beast-baf-figures-pre-orders",
@@ -269,95 +281,83 @@
    "url": "https://bleedingcool.com/collectibles/new-masters-of-the-universe-figure-arrives-from-mondo-with-king-hiss/",
    "source": "Bleeding Cool",
    "iso": "2026-12-03T18:52:08+00:00"
-  },
-  {
-   "title": "Hasbro G.I. Joe Classified Series 6″ Mistress Armada Figure Review",
-   "url": "https://toyhypeusa.com/2026/12/03/hasbro-g-i-joe-classified-series-mistress-armada-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-g-i-joe-classified-series-mistress-armada-figure-review",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-03T18:45:05+00:00"
-  },
-  {
-   "title": "Build Your Own Mecha Super Robot with New LEGO Creator 3-in-1",
-   "url": "https://bleedingcool.com/collectibles/build-your-own-mecha-super-robot-with-new-lego-creator-3-in-1/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-03T18:22:08+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-06T10:30:52+00:00",
+  "updatedISO": "2026-12-07T01:56:14+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
     "perDay": 2,
-    "change": 44
+    "change": 82
    },
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 63835,
-    "change": 34
+    "perDay": 65288,
+    "change": 38
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 2373,
-    "change": 20
-   },
-   {
-    "label": "Actiefiguren",
-    "article": "Action_figure",
-    "perDay": 148,
-    "change": 8
+    "perDay": 2433,
+    "change": 24
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 553,
-    "change": 3
+    "perDay": 567,
+    "change": 5
    },
    {
-    "label": "Masters of the Universe",
-    "article": "Masters_of_the_Universe",
-    "perDay": 482,
-    "change": -5
-   },
-   {
-    "label": "He-Man",
-    "article": "He-Man",
-    "perDay": 793,
-    "change": -6
+    "label": "Actiefiguren",
+    "article": "Action_figure",
+    "perDay": 143,
+    "change": 4
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 58,
-    "change": -9
+    "perDay": 61,
+    "change": -4
+   },
+   {
+    "label": "Masters of the Universe",
+    "article": "Masters_of_the_Universe",
+    "perDay": 478,
+    "change": -6
+   },
+   {
+    "label": "He-Man",
+    "article": "He-Man",
+    "perDay": 762,
+    "change": -10
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1752,
+    "perDay": 1734,
     "change": -12
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 69,
-    "change": -24
+    "perDay": 70,
+    "change": -21
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2890,
-    "change": -49
+    "perDay": 2806,
+    "change": -51
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 1039,
-    "change": -49
+    "perDay": 999,
+    "change": -51
    }
   ],
   "missed": []
