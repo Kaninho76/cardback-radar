@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-12T19:49:30+00:00",
+ "updatedISO": "2026-12-13T08:42:00+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Super7 ThunderCats Ultimates! Jackalman, Tug-Mug & Top Spinner (Cartoon-Inspired) Figures Available Now (Update)",
+   "url": "https://toyhypeusa.com/2026/12/13/super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update/?utm_source=rss&utm_medium=rss&utm_campaign=super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-13T05:01:46+00:00"
+  },
   {
    "title": "Cyborg Superman Reigns Supreme with Amazing Yamaguchi Revoltech",
    "url": "https://bleedingcool.com/collectibles/cyborg-superman-reigns-supreme-with-amazing-yamaguchi-revoltech/",
@@ -275,89 +281,83 @@
    "url": "https://toyhabits.com/marvel-legends-hellhunters-ghost-rider-and-x-factor-cyclops-with-jean-grey-preorders/",
    "source": "Toy Habits",
    "iso": "2026-12-09T19:59:04+00:00"
-  },
-  {
-   "title": "Super7 GI Joe ReAction+ Wave 13 Preorders",
-   "url": "https://toyhabits.com/super7-gi-joe-reaction-wave-13-preorders/",
-   "source": "Toy Habits",
-   "iso": "2026-12-09T19:22:52+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-12T19:49:30+00:00",
+  "updatedISO": "2026-12-13T08:42:00+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 90911,
-    "change": 72
+    "perDay": 96252,
+    "change": 75
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 71,
-    "change": 11
-   },
-   {
-    "label": "Transformers",
-    "article": "Transformers_(franchise)",
-    "perDay": 2,
-    "change": 10
-   },
-   {
-    "label": "Power Rangers",
-    "article": "Power_Rangers",
-    "perDay": 2070,
-    "change": 3
+    "perDay": 73,
+    "change": 16
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1917,
-    "change": 2
+    "perDay": 1940,
+    "change": 4
+   },
+   {
+    "label": "Power Rangers",
+    "article": "Power_Rangers",
+    "perDay": 2019,
+    "change": 0
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 548,
-    "change": 0
+    "perDay": 545,
+    "change": -1
+   },
+   {
+    "label": "Transformers",
+    "article": "Transformers_(franchise)",
+    "perDay": 1,
+    "change": -5
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 138,
-    "change": -1
+    "perDay": 131,
+    "change": -6
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 444,
-    "change": -7
+    "perDay": 440,
+    "change": -8
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 81,
-    "change": -7
+    "perDay": 79,
+    "change": -9
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 664,
-    "change": -18
+    "perDay": 658,
+    "change": -19
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 3090,
-    "change": -43
+    "perDay": 3148,
+    "change": -40
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
     "perDay": 991,
-    "change": -47
+    "change": -46
    }
   ],
   "missed": []
