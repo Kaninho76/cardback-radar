@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-17T05:59:49+00:00",
+ "updatedISO": "2026-12-17T13:20:32+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
   "The Toyark: HTTP 403",
-  "The Fwoosh: HTTP 500"
+  "The Fwoosh: HTTP 500",
+  "Toy Habits: URLError"
  ],
  "items": [
+  {
+   "title": "Spin Master Co-Founder Ronnen Harary Awards $250,000 to 10 Student Entrepreneurs Following Six-Week North American College Campus Tour",
+   "url": "https://www.actionfigureinsider.com/spin-master-co-founder-ronnen-harary-awards-250000-to-10-student-entrepreneurs-following-six-week-north-american-college-campus-tour/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-17T12:00:00+00:00"
+  },
   {
    "title": "Marvel Legends Retro Cardbacks Preorders",
    "url": "https://toyhabits.com/marvel-legends-retro-cardbacks-preorders/",
@@ -275,16 +281,10 @@
    "url": "https://toyhypeusa.com/2026/12/13/super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update/?utm_source=rss&utm_medium=rss&utm_campaign=super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update",
    "source": "Toy Hype USA",
    "iso": "2026-12-13T05:01:46+00:00"
-  },
-  {
-   "title": "Cyborg Superman Reigns Supreme with Amazing Yamaguchi Revoltech",
-   "url": "https://bleedingcool.com/collectibles/cyborg-superman-reigns-supreme-with-amazing-yamaguchi-revoltech/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-12T17:22:09+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-17T00:15:34+00:00",
+  "updatedISO": "2026-12-17T13:20:32+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
