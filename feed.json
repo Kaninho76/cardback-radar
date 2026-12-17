@@ -1,17 +1,83 @@
 {
- "updatedISO": "2026-12-17T13:20:32+00:00",
+ "updatedISO": "2026-12-17T18:29:56+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "MOTU Core Celebration 4-Pack Prince Adam and Teela Prototype Test Shots Discovered",
+   "url": "https://toyhabits.com/motu-core-celebration-4-pack-prince-adam-and-teela-prototype-test-shots-discovered/",
+   "source": "Toy Habits",
+   "iso": "2026-12-17T18:23:28+00:00"
+  },
+  {
+   "title": "DC Comics Metallo Joins Mattel's DC Premier Wave 4 Collection",
+   "url": "https://bleedingcool.com/collectibles/dc-comics-metallo-joins-mattels-dc-premier-wave-4-collection/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T18:22:08+00:00"
+  },
+  {
+   "title": "Hasbro Star Wars Fanstream Reveals Death Star Duel, George Lucas and More",
+   "url": "https://www.toyark.com/2026/12/17/hasbro-star-wars-fanstream-reveals-death-star-duel-george-lucas-and-more-603866",
+   "source": "The Toyark",
+   "iso": "2026-12-17T18:11:42+00:00"
+  },
+  {
+   "title": "Jada Toys Street Fighter Alpha 3 – Ryu, Chun-Li & Charlie Nash Figures Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/17/jada-toys-street-fighter-alpha-3-ryu-chun-li-charlie-nash-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=jada-toys-street-fighter-alpha-3-ryu-chun-li-charlie-nash-figures-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-17T17:02:48+00:00"
+  },
+  {
+   "title": "MOTU Origins Prototypes Discovered Including Potential DC Crossover Figures",
+   "url": "https://toyhabits.com/motu-origins-prototypes-discovered-including-potential-dc-crossover-figures/",
+   "source": "Toy Habits",
+   "iso": "2026-12-17T16:56:47+00:00"
+  },
+  {
+   "title": "Mattel Continues DC Premier Line with the Return of Superman",
+   "url": "https://bleedingcool.com/collectibles/mattel-continues-dc-premier-line-with-the-return-of-superman/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T16:23:08+00:00"
+  },
+  {
+   "title": "Hasbro Marvel Legends Series 6″ Venom (ReIssue) Figure Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/17/hasbro-marvel-legends-series-venom-reissue-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-venom-reissue-figure-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-17T16:06:13+00:00"
+  },
+  {
+   "title": "I Predict&#8230; Gris Grimly's Elvira Tarot Deck In Comic Shops In March",
+   "url": "https://bleedingcool.com/comics/i-predict-gris-grimlys-elvira-tarot-deck-in-comic-shops-in-march/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T15:59:11+00:00"
+  },
+  {
+   "title": "Bandai Scrambles the King of the Monsters for Wave 2 Mystery Godzilla",
+   "url": "https://bleedingcool.com/collectibles/bandai-scrambles-the-king-of-the-monsters-for-wave-2-mystery-godzilla/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T15:52:09+00:00"
+  },
+  {
+   "title": "Masters of the Universe Snake Mountain Returns with New Mattel Playset",
+   "url": "https://bleedingcool.com/collectibles/masters-of-the-universe-snake-mountain-returns-with-new-mattel-playset/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T15:23:08+00:00"
+  },
+  {
+   "title": "Hasbro Debuts New Original Film Harry Potter Enchanted Mini Figures",
+   "url": "https://bleedingcool.com/collectibles/hasbro-debuts-new-original-film-harry-potter-enchanted-mini-figures/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-17T14:22:10+00:00"
+  },
   {
    "title": "Spin Master Co-Founder Ronnen Harary Awards $250,000 to 10 Student Entrepreneurs Following Six-Week North American College Campus Tour",
    "url": "https://www.actionfigureinsider.com/spin-master-co-founder-ronnen-harary-awards-250000-to-10-student-entrepreneurs-following-six-week-north-american-college-campus-tour/",
@@ -215,72 +281,6 @@
    "url": "https://toyhypeusa.com/2026/12/15/jada-toys-mega-man-wave-4-gemini-laser-mega-man-snake-man-proto-man-1-12-scale-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=jada-toys-mega-man-wave-4-gemini-laser-mega-man-snake-man-proto-man-1-12-scale-figures-available-now",
    "source": "Toy Hype USA",
    "iso": "2026-12-15T08:56:45+00:00"
-  },
-  {
-   "title": "BigBadToyStore Adds ToyHypeUSA’s Top 10 Shopping Suggestions To Collector-Curated Holiday Favorites",
-   "url": "https://toyhypeusa.com/2026/12/14/bigbadtoystore-adds-toyhypeusas-top-10-shopping-suggestions-to-collector-curated-holiday-favorites/?utm_source=rss&utm_medium=rss&utm_campaign=bigbadtoystore-adds-toyhypeusas-top-10-shopping-suggestions-to-collector-curated-holiday-favorites",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-15T00:14:06+00:00"
-  },
-  {
-   "title": "AFi Report: Mattel’s 2026 Holiday Tent Sale",
-   "url": "https://www.actionfigureinsider.com/afi-report-mattels-2026-holiday-tent-sale/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-14T21:49:57+00:00"
-  },
-  {
-   "title": "Hasbro Star Wars The Black Series 6″ Vao & Carth Onas & The Mandalorian, Mercenary Guard Droid & Mercenary STAP Figure Sets (Update 2)",
-   "url": "https://toyhypeusa.com/2026/12/14/hasbro-star-wars-tbs-vao-carth-onas-the-mandalorian-mercenary-guard-droid-mercenary-stap-figure-sets-update-2/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-star-wars-tbs-vao-carth-onas-the-mandalorian-mercenary-guard-droid-mercenary-stap-figure-sets-update-2",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-14T21:23:47+00:00"
-  },
-  {
-   "title": "Hasbro G.I. Joe Classified Series 6″ Toxo-Viper Figure Review",
-   "url": "https://toyhypeusa.com/2026/12/14/hasbro-g-i-joe-classified-series-toxo-viper-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-g-i-joe-classified-series-toxo-viper-figure-review",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-14T19:52:26+00:00"
-  },
-  {
-   "title": "LEGO Art Brings Vincent van Gogh's Almond Blossom Painting to Life",
-   "url": "https://bleedingcool.com/collectibles/lego-art-brings-vincent-van-goghs-almond-blossom-painting-to-life/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-14T18:21:08+00:00"
-  },
-  {
-   "title": "Doctor Doom Takes Over Movie Theaters for Avengers: Doomsday",
-   "url": "https://bleedingcool.com/collectibles/doctor-doom-takes-over-movie-theaters-for-avengers-doomsday/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-14T17:22:08+00:00"
-  },
-  {
-   "title": "Disney Debuts Star Wars: Ahsoka's Shin Hati Legacy Lightsaber Hilt",
-   "url": "https://bleedingcool.com/collectibles/disney-debuts-star-wars-ahsokas-shin-hati-legacy-lightsaber-hilt/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-14T16:52:07+00:00"
-  },
-  {
-   "title": "LEGO Celebrates 20 Years of Modular Buildings With New Clock Tower",
-   "url": "https://bleedingcool.com/collectibles/lego-celebrates-20-years-of-modular-buildings-with-new-clock-tower/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-14T16:23:08+00:00"
-  },
-  {
-   "title": "Disney Wishables Shimmering Mickey Mouse and Friends Arrives",
-   "url": "https://bleedingcool.com/collectibles/disney-wishables-shimmering-mickey-mouse-and-friends-arrives/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-14T15:53:08+00:00"
-  },
-  {
-   "title": "@Hasbro Unleashes Brand-New BEYBLADE X Chaos Clash Beystadium Arena",
-   "url": "https://www.actionfigureinsider.com/hasbro-unleashes-brand-new-beyblade-x-chaos-clash-beystadium-arena/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-13T12:00:16+00:00"
-  },
-  {
-   "title": "Super7 ThunderCats Ultimates! Jackalman, Tug-Mug & Top Spinner (Cartoon-Inspired) Figures Available Now (Update)",
-   "url": "https://toyhypeusa.com/2026/12/13/super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update/?utm_source=rss&utm_medium=rss&utm_campaign=super7-thundercats-ultimates-jackalman-tug-mug-top-spinner-cartoon-inspired-figures-available-now-update",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-13T05:01:46+00:00"
   }
  ],
  "trends": {
