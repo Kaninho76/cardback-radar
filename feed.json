@@ -1,17 +1,29 @@
 {
- "updatedISO": "2026-12-17T00:15:34+00:00",
+ "updatedISO": "2026-12-17T05:59:49+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
+  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Marvel Legends Retro Cardbacks Preorders",
+   "url": "https://toyhabits.com/marvel-legends-retro-cardbacks-preorders/",
+   "source": "Toy Habits",
+   "iso": "2026-12-17T05:14:08+00:00"
+  },
+  {
+   "title": "BigBadToyStore News: Marvel, DC, MOTU, Mega Man, Bioshock, Gundam Assemble & More",
+   "url": "https://toyhypeusa.com/2026/12/16/bbts-marvel-dc-motu-mega-man-bioshock-gundam-assemble/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-marvel-dc-motu-mega-man-bioshock-gundam-assemble",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-17T00:59:01+00:00"
+  },
   {
    "title": "Hasbro G.I. Joe Classified Series 6″ Clifton “Iceberg” Nash Figure Review",
    "url": "https://toyhypeusa.com/2026/12/16/hasbro-gijoe-classified-series-clifton-iceberg-nash-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-gijoe-classified-series-clifton-iceberg-nash-figure-review",
@@ -269,18 +281,6 @@
    "url": "https://bleedingcool.com/collectibles/cyborg-superman-reigns-supreme-with-amazing-yamaguchi-revoltech/",
    "source": "Bleeding Cool",
    "iso": "2026-12-12T17:22:09+00:00"
-  },
-  {
-   "title": "LEGO Prepares for Doomsday with Doctor Doom Collectors' Edition",
-   "url": "https://bleedingcool.com/collectibles/lego-prepares-for-doomsday-with-doctor-doom-collectors-edition/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-12T16:23:08+00:00"
-  },
-  {
-   "title": "LEGO French Bulldog Puppy Steals Your Heart with New Icons Set!",
-   "url": "https://bleedingcool.com/collectibles/lego-french-bulldog-puppy-steals-your-heart-with-new-icons-set/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-12T15:22:08+00:00"
   }
  ],
  "trends": {
