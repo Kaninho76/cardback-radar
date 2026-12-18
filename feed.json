@@ -1,17 +1,41 @@
 {
- "updatedISO": "2026-12-18T02:28:36+00:00",
+ "updatedISO": "2026-12-18T09:44:51+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "King of Fighters ’98 – Kim Team by Joy Toy",
+   "url": "https://www.toyark.com/2026/12/17/king-of-fighters-98-kim-team-by-joy-toy-603990",
+   "source": "The Toyark",
+   "iso": "2026-12-18T04:10:39+00:00"
+  },
+  {
+   "title": "Buddy Ultimate Figure by NECA",
+   "url": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
+   "source": "The Toyark",
+   "iso": "2026-12-18T03:54:46+00:00"
+  },
+  {
+   "title": "Street Fighter Alpha 3 – Jada Toys Chun-Li, Charlie, and Ryu",
+   "url": "https://www.toyark.com/2026/12/17/street-fighter-alpha-3-jada-toys-chun-li-charlie-and-ryu-603945",
+   "source": "The Toyark",
+   "iso": "2026-12-18T03:46:57+00:00"
+  },
+  {
+   "title": "Roboto MOTU Core Celebration 4-Pack Prototype Test Shots Discovered",
+   "url": "https://toyhabits.com/roboto-motu-core-celebration-4-pack-prototype-test-shots-discovered/",
+   "source": "Toy Habits",
+   "iso": "2026-12-17T23:55:59+00:00"
+  },
   {
    "title": "@Hasbro Concludes 2026 with #STARWARS Fanstream Reveals",
    "url": "https://www.actionfigureinsider.com/hasbro-concludes-2026-with-starwars-fanstream-reveals/",
@@ -257,30 +281,6 @@
    "url": "https://toyhypeusa.com/2026/12/15/jada-toys-mega-man-wave-5-rush-guts-man-bomb-man-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=jada-toys-mega-man-wave-5-rush-guts-man-bomb-man-figures-pre-orders",
    "source": "Toy Hype USA",
    "iso": "2026-12-15T17:02:39+00:00"
-  },
-  {
-   "title": "Blokees Debuts New 1:35 Scale Jurassic Park T. Rex Model Kit",
-   "url": "https://bleedingcool.com/collectibles/blokees-debuts-new-135-scale-jurassic-park-t-rex-model-kit/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-15T16:52:15+00:00"
-  },
-  {
-   "title": "Mattel DC Premier Wave 4 – Superman, Brainiac, Blue Beetle & Batman (EMP Suit) Figures Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/15/mattel-dc-premier-wave-4-superman-brainiac-blue-beetle-batman-emp-suit-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-dc-premier-wave-4-superman-brainiac-blue-beetle-batman-emp-suit-figures-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-15T16:20:29+00:00"
-  },
-  {
-   "title": "Mattel: Masters of the Universe Origins Snake Mountain Version 2 Playset Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/15/mattel-masters-of-the-universe-origins-snake-mountain-version-2-playset-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-masters-of-the-universe-origins-snake-mountain-version-2-playset-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-15T16:03:43+00:00"
-  },
-  {
-   "title": "Fanhome Debuts Iron Man Mark 85 Large-Scale Build-Up Model",
-   "url": "https://toyhypeusa.com/2026/12/15/fanhome-debuts-iron-man-mark-85-large-scale-build-up-model/?utm_source=rss&utm_medium=rss&utm_campaign=fanhome-debuts-iron-man-mark-85-large-scale-build-up-model",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-15T15:59:25+00:00"
   }
  ],
  "trends": {
