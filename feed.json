@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-19T06:23:27+00:00",
+ "updatedISO": "2026-12-19T13:18:55+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
+  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Hasbro Marks 2026 With Approximately $18 Million in Philanthropic Support, Powered by Employees, Fans and Community Partners",
+   "url": "https://www.actionfigureinsider.com/hasbro-marks-2026-with-approximately-18-million-in-philanthropic-support-powered-by-employees-fans-and-community-partners/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-19T12:00:37+00:00"
+  },
   {
    "title": "NECA McDonalds Ultimate Hamburglar Preorder",
    "url": "https://toyhabits.com/neca-mcdonalds-ultimate-hamburglar-preorder/",
@@ -275,12 +281,6 @@
    "url": "https://bleedingcool.com/collectibles/mattel-brings-scarab-powered-action-to-life-with-new-blue-beetle/",
    "source": "Bleeding Cool",
    "iso": "2026-12-16T18:22:08+00:00"
-  },
-  {
-   "title": "Hasbro Marvel Legends Series Retro 6″ The Uncanny X-Men Wave 1 2027 Figures Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/16/hasbro-marvel-legends-series-retro-the-uncanny-x-men-wave-1-2027-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-retro-the-uncanny-x-men-wave-1-2027-figures-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-16T18:02:39+00:00"
   }
  ],
  "trends": {
