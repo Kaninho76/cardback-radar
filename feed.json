@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-19T00:36:03+00:00",
+ "updatedISO": "2026-12-19T06:23:27+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "NECA McDonalds Ultimate Hamburglar Preorder",
+   "url": "https://toyhabits.com/neca-mcdonalds-ultimate-hamburglar-preorder/",
+   "source": "Toy Habits",
+   "iso": "2026-12-19T00:56:34+00:00"
+  },
   {
    "title": "Entertainment Earth News: Marvel, Street Fighter, Transformers, Mega Man, DC, Star Wars, Tigersharks & TMNT",
    "url": "https://toyhypeusa.com/2026/12/18/ee-marvel-street-fighter-transformers-mega-man-dc-star-wars-tigersharks-tmnt/?utm_source=rss&utm_medium=rss&utm_campaign=ee-marvel-street-fighter-transformers-mega-man-dc-star-wars-tigersharks-tmnt",
@@ -275,89 +281,83 @@
    "url": "https://toyhypeusa.com/2026/12/16/hasbro-marvel-legends-series-retro-the-uncanny-x-men-wave-1-2027-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-retro-the-uncanny-x-men-wave-1-2027-figures-pre-orders",
    "source": "Toy Hype USA",
    "iso": "2026-12-16T18:02:39+00:00"
-  },
-  {
-   "title": "New Light-Up Harry Potter Wand Collection Revealed from Hasbro",
-   "url": "https://bleedingcool.com/collectibles/new-light-up-harry-potter-wand-collection-revealed-from-hasbro/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-16T17:22:10+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-18T16:20:22+00:00",
+  "updatedISO": "2026-12-19T06:23:27+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 395133,
-    "change": 497
+    "perDay": 574966,
+    "change": 745
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 7,
-    "change": 300
+    "perDay": 10,
+    "change": 496
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 76,
-    "change": 19
+    "perDay": 77,
+    "change": 21
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1945,
-    "change": 4
+    "perDay": 1926,
+    "change": 3
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 448,
+    "perDay": 447,
     "change": -4
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1844,
-    "change": -9
+    "perDay": 1831,
+    "change": -10
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 484,
-    "change": -10
-   },
-   {
-    "label": "McFarlane Toys",
-    "article": "McFarlane_Toys",
-    "perDay": 65,
-    "change": -13
+    "perDay": 473,
+    "change": -11
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 118,
+    "perDay": 117,
     "change": -15
+   },
+   {
+    "label": "McFarlane Toys",
+    "article": "McFarlane_Toys",
+    "perDay": 60,
+    "change": -19
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 620,
-    "change": -21
+    "perDay": 618,
+    "change": -20
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2683,
-    "change": -36
+    "perDay": 2563,
+    "change": -37
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 914,
-    "change": -37
+    "perDay": 866,
+    "change": -38
    }
   ],
   "missed": []
