@@ -1,17 +1,41 @@
 {
- "updatedISO": "2026-12-19T13:18:55+00:00",
+ "updatedISO": "2026-12-19T17:42:30+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "New Marvel Legends Retro X-Men Figure Wave Introduces Hepzibah",
+   "url": "https://bleedingcool.com/collectibles/new-marvel-legends-retro-x-men-figure-wave-introduces-hepzibah/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-19T17:22:10+00:00"
+  },
+  {
+   "title": "Marvel Legends Storm Brings the Thunder in Retro X-Men Figure Wave",
+   "url": "https://bleedingcool.com/collectibles/marvel-legends-storm-brings-the-thunder-in-retro-x-men-figure-wave/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-19T16:22:10+00:00"
+  },
+  {
+   "title": "Exodus Joins Hasbro's Retro X-Men Marvel Legends Figure Wave",
+   "url": "https://bleedingcool.com/collectibles/exodus-joins-hasbros-retro-x-men-marvel-legends-figure-wave/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-19T15:22:10+00:00"
+  },
+  {
+   "title": "Jon \"Dutch\" Vander Takes Flight for Star Wars: The Black Series",
+   "url": "https://bleedingcool.com/collectibles/jon-dutch-vander-takes-flight-for-star-wars-the-black-series/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-19T14:21:10+00:00"
+  },
   {
    "title": "Hasbro Marks 2026 With Approximately $18 Million in Philanthropic Support, Powered by Employees, Fans and Community Partners",
    "url": "https://www.actionfigureinsider.com/hasbro-marks-2026-with-approximately-18-million-in-philanthropic-support-powered-by-employees-fans-and-community-partners/",
@@ -257,30 +281,6 @@
    "url": "https://toyhypeusa.com/2026/12/16/bbts-marvel-dc-motu-mega-man-bioshock-gundam-assemble/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-marvel-dc-motu-mega-man-bioshock-gundam-assemble",
    "source": "Toy Hype USA",
    "iso": "2026-12-17T00:59:01+00:00"
-  },
-  {
-   "title": "Hasbro G.I. Joe Classified Series 6″ Clifton “Iceberg” Nash Figure Review",
-   "url": "https://toyhypeusa.com/2026/12/16/hasbro-gijoe-classified-series-clifton-iceberg-nash-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-gijoe-classified-series-clifton-iceberg-nash-figure-review",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-16T20:51:36+00:00"
-  },
-  {
-   "title": "Mezco Toyz Fantastic Four One:12 Collective Deluxe Steel Boxed Set (ReIssue) Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/16/mezco-toyz-fantastic-four-one12-collective-deluxe-steel-boxed-set-reissue-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mezco-toyz-fantastic-four-one12-collective-deluxe-steel-boxed-set-reissue-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-16T20:05:53+00:00"
-  },
-  {
-   "title": "2027 Marvel Legends X-Men Retro Series Up for Order! Exodus! Hepzibah!",
-   "url": "https://marveltoynews.com/2027-marvel-legends-x-men-retro-series-up-for-order-exodus-hepzibah/",
-   "source": "Marvel Toy News",
-   "iso": "2026-12-16T18:50:56+00:00"
-  },
-  {
-   "title": "Mattel Brings Scarab-Powered Action to Life with New Blue Beetle",
-   "url": "https://bleedingcool.com/collectibles/mattel-brings-scarab-powered-action-to-life-with-new-blue-beetle/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-16T18:22:08+00:00"
   }
  ],
  "trends": {
