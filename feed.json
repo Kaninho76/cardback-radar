@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-20T18:31:15+00:00",
+ "updatedISO": "2026-12-20T22:30:07+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
-  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500"
+  "The Fwoosh: HTTP 500",
+  "Toy Habits: URLError"
  ],
  "items": [
+  {
+   "title": "ToyHypeUSA Picks Top 10 Action Figures For 2026",
+   "url": "https://toyhypeusa.com/2026/12/20/toyhypeusa-picks-top-10-action-figures-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=toyhypeusa-picks-top-10-action-figures-for-2026",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-20T19:36:19+00:00"
+  },
   {
    "title": "McDonald’s – NECA Hamburglar Figure",
    "url": "https://www.toyark.com/2026/12/19/mcdonalds-neca-hamburglar-figure-604015",
@@ -275,12 +281,6 @@
    "url": "https://bleedingcool.com/collectibles/hasbro-debuts-new-original-film-harry-potter-enchanted-mini-figures/",
    "source": "Bleeding Cool",
    "iso": "2026-12-17T14:22:10+00:00"
-  },
-  {
-   "title": "Spin Master Co-Founder Ronnen Harary Awards $250,000 to 10 Student Entrepreneurs Following Six-Week North American College Campus Tour",
-   "url": "https://www.actionfigureinsider.com/spin-master-co-founder-ronnen-harary-awards-250000-to-10-student-entrepreneurs-following-six-week-north-american-college-campus-tour/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-17T12:00:00+00:00"
   }
  ],
  "trends": {
