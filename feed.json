@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-20T22:30:07+00:00",
+ "updatedISO": "2026-12-21T02:16:18+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Checking in on the Latest Pop Corn Buckets",
+   "url": "https://www.actionfigureinsider.com/checking-in-on-the-latest-pop-corn-buckets/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-21T00:51:20+00:00"
+  },
   {
    "title": "ToyHypeUSA Picks Top 10 Action Figures For 2026",
    "url": "https://toyhypeusa.com/2026/12/20/toyhypeusa-picks-top-10-action-figures-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=toyhypeusa-picks-top-10-action-figures-for-2026",
@@ -89,6 +95,12 @@
    "url": "https://bleedingcool.com/collectibles/hasbro-celebrates-50-years-with-george-lucas-with-new-star-wars-figure/",
    "source": "Bleeding Cool",
    "iso": "2026-12-18T20:22:14+00:00"
+  },
+  {
+   "title": "Fanhome Expands Innovative Collectibles Catalog To Canada",
+   "url": "https://toyhypeusa.com/2026/12/18/fanhome-expands-innovative-collectibles-catalog-to-canada/?utm_source=rss&utm_medium=rss&utm_campaign=fanhome-expands-innovative-collectibles-catalog-to-canada",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-18T20:00:50+00:00"
   },
   {
    "title": "Cyclops Returns to Lead the X-Men with New Retro Marvel Legends",
@@ -269,94 +281,82 @@
    "url": "https://bleedingcool.com/collectibles/bandai-scrambles-the-king-of-the-monsters-for-wave-2-mystery-godzilla/",
    "source": "Bleeding Cool",
    "iso": "2026-12-17T15:52:09+00:00"
-  },
-  {
-   "title": "Masters of the Universe Snake Mountain Returns with New Mattel Playset",
-   "url": "https://bleedingcool.com/collectibles/masters-of-the-universe-snake-mountain-returns-with-new-mattel-playset/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-17T15:23:08+00:00"
-  },
-  {
-   "title": "Hasbro Debuts New Original Film Harry Potter Enchanted Mini Figures",
-   "url": "https://bleedingcool.com/collectibles/hasbro-debuts-new-original-film-harry-potter-enchanted-mini-figures/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-17T14:22:10+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-20T13:29:14+00:00",
+  "updatedISO": "2026-12-21T02:16:18+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 754317,
-    "change": 973
+    "perDay": 901161,
+    "change": 1142
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 11,
-    "change": 540
+    "perDay": 12,
+    "change": 625
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 83,
-    "change": 29
+    "perDay": 86,
+    "change": 33
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1931,
-    "change": 4
+    "perDay": 1907,
+    "change": 2
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 444,
-    "change": -5
-   },
-   {
-    "label": "Power Rangers",
-    "article": "Power_Rangers",
-    "perDay": 1833,
-    "change": -9
+    "perDay": 434,
+    "change": -7
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 478,
-    "change": -10
+    "perDay": 483,
+    "change": -9
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 120,
-    "change": -12
+    "perDay": 123,
+    "change": -9
+   },
+   {
+    "label": "Power Rangers",
+    "article": "Power_Rangers",
+    "perDay": 1812,
+    "change": -10
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 58,
-    "change": -20
+    "perDay": 59,
+    "change": -18
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 599,
-    "change": -22
-   },
-   {
-    "label": "Godzilla",
-    "article": "Godzilla",
-    "perDay": 2468,
-    "change": -36
+    "perDay": 571,
+    "change": -26
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 856,
+    "perDay": 837,
+    "change": -35
+   },
+   {
+    "label": "Godzilla",
+    "article": "Godzilla",
+    "perDay": 2401,
     "change": -36
    }
   ],
