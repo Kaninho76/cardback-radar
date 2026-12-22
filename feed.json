@@ -1,15 +1,15 @@
 {
- "updatedISO": "2026-12-22T01:32:04+00:00",
+ "updatedISO": "2026-12-22T09:02:52+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
   {
@@ -284,80 +284,80 @@
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-21T19:08:06+00:00",
+  "updatedISO": "2026-12-22T09:02:52+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 901161,
-    "change": 1142
+    "perDay": 1026313,
+    "change": 1259
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 12,
-    "change": 625
+    "perDay": 14,
+    "change": 778
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 86,
-    "change": 33
+    "perDay": 90,
+    "change": 40
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1907,
+    "perDay": 1899,
     "change": 2
-   },
-   {
-    "label": "Masters of the Universe",
-    "article": "Masters_of_the_Universe",
-    "perDay": 434,
-    "change": -7
-   },
-   {
-    "label": "G.I. Joe",
-    "article": "G.I._Joe",
-    "perDay": 483,
-    "change": -9
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 123,
-    "change": -9
+    "perDay": 131,
+    "change": -4
+   },
+   {
+    "label": "Masters of the Universe",
+    "article": "Masters_of_the_Universe",
+    "perDay": 442,
+    "change": -5
+   },
+   {
+    "label": "G.I. Joe",
+    "article": "G.I._Joe",
+    "perDay": 484,
+    "change": -8
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1812,
-    "change": -10
+    "perDay": 1765,
+    "change": -12
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 59,
-    "change": -18
+    "perDay": 61,
+    "change": -14
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 571,
-    "change": -26
+    "perDay": 576,
+    "change": -24
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 837,
+    "perDay": 811,
     "change": -35
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2401,
-    "change": -36
+    "perDay": 2276,
+    "change": -37
    }
   ],
   "missed": []
