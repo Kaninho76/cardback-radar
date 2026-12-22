@@ -1,17 +1,71 @@
 {
- "updatedISO": "2026-12-22T16:53:20+00:00",
+ "updatedISO": "2026-12-22T22:05:53+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Bandai Expands Godzilla Godziburst Line with Baby Godzilla and Mothra",
+   "url": "https://bleedingcool.com/collectibles/bandai-expands-godzilla-godziburst-line-with-baby-godzilla-and-mothra/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T20:22:10+00:00"
+  },
+  {
+   "title": "Takara-Tomy Transformers Masterpiece MPG-21 Rumble & Frenzy MPG-22 Jaguar & Buzzsaw & Ratbat Figures Available Now",
+   "url": "https://toyhypeusa.com/2026/12/22/takara-tomy-transformers-masterpiece-mpg-21-rumble-frenzy-mpg-22-jaguar-buzzsaw-ratbat-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=takara-tomy-transformers-masterpiece-mpg-21-rumble-frenzy-mpg-22-jaguar-buzzsaw-ratbat-figures-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-22T19:58:10+00:00"
+  },
+  {
+   "title": "Super7 G.I. Joe ReAction+ Ninja Force Destro & Quick Kick Figures Review",
+   "url": "https://toyhypeusa.com/2026/12/22/super7-gijoe-reaction-ninja-force-destro-quick-kick-figures-review/?utm_source=rss&utm_medium=rss&utm_campaign=super7-gijoe-reaction-ninja-force-destro-quick-kick-figures-review",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-22T19:34:12+00:00"
+  },
+  {
+   "title": "Hasbro Brings C-3PO Back to Star Wars: The Vintage Collection for 2027",
+   "url": "https://bleedingcool.com/collectibles/hasbro-brings-c-3po-back-to-star-wars-the-vintage-collection-for-2027/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T19:22:09+00:00"
+  },
+  {
+   "title": "Charlie Nash Joins Jada Toys New Street Fighter Alpha 3 Collection",
+   "url": "https://bleedingcool.com/collectibles/charlie-nash-joins-jada-toys-new-street-fighter-alpha-3-collection/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T18:21:08+00:00"
+  },
+  {
+   "title": "Takara-Tomy Transformers Missing Link VSA Hubcap vs. Bug Bite & New Legends NL-11 Burning Megatron Figures Pre-Orders (Update)",
+   "url": "https://toyhypeusa.com/2026/12/22/takara-tomy-transformers-missing-link-vsa-hubcap-vs-bug-bite-new-legends-nl-11-burning-megatron-figures-pre-orders-update/?utm_source=rss&utm_medium=rss&utm_campaign=takara-tomy-transformers-missing-link-vsa-hubcap-vs-bug-bite-new-legends-nl-11-burning-megatron-figures-pre-orders-update",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-22T18:00:43+00:00"
+  },
+  {
+   "title": "SDCC Addresses Hall H Policy After Marvel Studios/Wristband Issues",
+   "url": "https://bleedingcool.com/tv/sdcc-addresses-hall-h-policy-after-marvel-studios-wristband-issues/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T17:44:13+00:00"
+  },
+  {
+   "title": "Mezco's One:12 Collective Jack Skellington Brings Halloween to Life!",
+   "url": "https://bleedingcool.com/collectibles/mezcos-one12-collective-jack-skellington-brings-halloween-to-life/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T17:22:08+00:00"
+  },
+  {
+   "title": "NECA's Ultimate Hamburglar Is Ready to Steal Your McDonald's",
+   "url": "https://bleedingcool.com/collectibles/necas-ultimate-hamburglar-is-ready-to-steal-your-mcdonalds/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-22T16:52:09+00:00"
+  },
   {
    "title": "Sally Brings More Nightmare Before Christmas Magic to Mezco Toyz",
    "url": "https://bleedingcool.com/collectibles/sally-brings-more-nightmare-before-christmas-magic-to-mezco-toyz/",
@@ -37,6 +91,24 @@
    "iso": "2026-12-22T14:22:08+00:00"
   },
   {
+   "title": "TFSource News! Iron Factory, Fans Toys, Dr. Wu, Winter Sale, Huge 400+ Restock and More!",
+   "url": "https://www.toyark.com/2026/12/22/tfsource-news-iron-factory-fans-toys-dr-wu-winter-sale-huge-400-restock-and-more-604102",
+   "source": "The Toyark",
+   "iso": "2026-12-22T13:08:23+00:00"
+  },
+  {
+   "title": "JFS Toys Enters Judicial Liquidation",
+   "url": "https://www.toyark.com/2026/12/22/jfs-toys-enters-judicial-liquidation-604100",
+   "source": "The Toyark",
+   "iso": "2026-12-22T12:52:57+00:00"
+  },
+  {
+   "title": "The Nightmare Before Christmas – Mezco Jack and Sally Figures",
+   "url": "https://www.toyark.com/2026/12/22/the-nightmare-before-christmas-mezco-jack-and-sally-figures-604063",
+   "source": "The Toyark",
+   "iso": "2026-12-22T12:38:19+00:00"
+  },
+  {
    "title": "Bit Bot Reveals Officially Licensed Collectible “‘Allo” Worm Bookend Set From Jim Henson’s Labyrinth",
    "url": "https://www.actionfigureinsider.com/bit-bot-reveals-officially-licensed-collectible-allo-worm-bookend-set-from-jim-hensons-labyrinth/",
    "source": "Action Figure Insider",
@@ -55,7 +127,7 @@
    "iso": "2026-12-21T21:56:22+00:00"
   },
   {
-   "title": "Takara-Tomy Transformers New Legends NL-02 Menasor (Generation 2 Deco) Figure Shipping Update",
+   "title": "Takara-Tomy Transformers New Legends NL-02 Menasor (Generation 2 Deco) Figure Shipping Update (Update For December 22nd)",
    "url": "https://toyhypeusa.com/2026/12/21/takara-tomy-transformers-new-legends-nl-02-menasor-generation-2-deco-figure-shipping-update/?utm_source=rss&utm_medium=rss&utm_campaign=takara-tomy-transformers-new-legends-nl-02-menasor-generation-2-deco-figure-shipping-update",
    "source": "Toy Hype USA",
    "iso": "2026-12-21T21:21:10+00:00"
@@ -209,82 +281,10 @@
    "url": "https://toyhypeusa.com/2026/12/18/ee-marvel-street-fighter-transformers-mega-man-dc-star-wars-tigersharks-tmnt/?utm_source=rss&utm_medium=rss&utm_campaign=ee-marvel-street-fighter-transformers-mega-man-dc-star-wars-tigersharks-tmnt",
    "source": "Toy Hype USA",
    "iso": "2026-12-18T21:32:20+00:00"
-  },
-  {
-   "title": "Hasbro Marvel Legends Series 6″ The Amazing Spider-Man (Marvel Holiday Special) Figure Review",
-   "url": "https://toyhypeusa.com/2026/12/18/hasbro-marvel-legends-series-the-amazing-spider-man-marvel-holiday-special-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-the-amazing-spider-man-marvel-holiday-special-figure-review",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-18T21:23:58+00:00"
-  },
-  {
-   "title": "Holiday Stocking Stuffers and Last-Minute Gifts for Collectors",
-   "url": "https://bleedingcool.com/collectibles/holiday-stocking-stuffers-and-last-minute-gifts-for-collectors/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T21:22:08+00:00"
-  },
-  {
-   "title": "Hasbro Celebrates 50 Years with George Lucas with New Star Wars Figure",
-   "url": "https://bleedingcool.com/collectibles/hasbro-celebrates-50-years-with-george-lucas-with-new-star-wars-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T20:22:14+00:00"
-  },
-  {
-   "title": "Fanhome Expands Innovative Collectibles Catalog To Canada",
-   "url": "https://toyhypeusa.com/2026/12/18/fanhome-expands-innovative-collectibles-catalog-to-canada/?utm_source=rss&utm_medium=rss&utm_campaign=fanhome-expands-innovative-collectibles-catalog-to-canada",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-18T20:00:50+00:00"
-  },
-  {
-   "title": "Cyclops Returns to Lead the X-Men with New Retro Marvel Legends",
-   "url": "https://bleedingcool.com/collectibles/cyclops-returns-to-lead-the-x-men-with-new-retro-marvel-legends/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T19:21:10+00:00"
-  },
-  {
-   "title": "Mattel Masters of the Universe Masterverse Vintage Collection Man-at-Arms Figure Available Now",
-   "url": "https://toyhypeusa.com/2026/12/18/mattel-motu-masterverse-vintage-collection-man-at-arms-figure-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-masterverse-vintage-collection-man-at-arms-figure-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-18T19:11:22+00:00"
-  },
-  {
-   "title": "BigBadWorkShop x Gridiron Studios – Gridiron Warfare Arctic Skull Crushers & Skull Crushers Figures Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/18/bigbadworkshop-x-gridiron-studios-gridiron-warfare-arctic-skull-crushers-skull-crushers-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=bigbadworkshop-x-gridiron-studios-gridiron-warfare-arctic-skull-crushers-skull-crushers-figures-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-18T18:57:48+00:00"
-  },
-  {
-   "title": "Commander Cody Fights for the Empire with New 6\" Star Wars Figure",
-   "url": "https://bleedingcool.com/collectibles/commander-cody-fights-for-the-empire-with-new-6-star-wars-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T18:22:09+00:00"
-  },
-  {
-   "title": "Hasbro Recreates the Death Star Duel with New Star Wars 2-Pack",
-   "url": "https://bleedingcool.com/collectibles/hasbro-recreates-the-death-star-duel-with-new-star-wars-2-pack/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T17:52:08+00:00"
-  },
-  {
-   "title": "Marvel Legends Takes Wolverine Back to His Classified Team X Days",
-   "url": "https://bleedingcool.com/collectibles/marvel-legends-takes-wolverine-back-to-his-classified-team-x-days/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T17:22:13+00:00"
-  },
-  {
-   "title": "Mezco One:12 Collective Fantastic Four Returns with New Boxed Set",
-   "url": "https://bleedingcool.com/collectibles/mezco-one12-collective-fantastic-four-returns-with-new-boxed-set/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T16:53:09+00:00"
-  },
-  {
-   "title": "Mechagodzilla Brings More Mayhem to Bandai's Godzilla Godziburst",
-   "url": "https://bleedingcool.com/collectibles/mechagodzilla-brings-more-mayhem-to-bandais-godzilla-godziburst/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-18T15:52:13+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-22T09:02:52+00:00",
+  "updatedISO": "2026-12-22T22:05:53+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
