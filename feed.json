@@ -1,17 +1,47 @@
 {
- "updatedISO": "2026-12-21T19:08:06+00:00",
+ "updatedISO": "2026-12-22T01:32:04+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
   "The Toyark",
-  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500"
+  "The Fwoosh: HTTP 500",
+  "Toy Habits: URLError"
  ],
  "items": [
+  {
+   "title": "Mezco Toyz The Nightmare Before Christmas One:12 Collective Jack Skeleton & Sally Figures Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/21/mezco-toyz-the-nightmare-before-christmas-one12-collective-jack-skeleton-sally-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mezco-toyz-the-nightmare-before-christmas-one12-collective-jack-skeleton-sally-figures-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-22T00:18:59+00:00"
+  },
+  {
+   "title": "ATLUS and Hiya Announce New Persona 5 Royal Noir Figure!",
+   "url": "https://www.actionfigureinsider.com/atlus-and-hiya-announce-new-persona-5-royal-noir-figure/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-21T21:56:22+00:00"
+  },
+  {
+   "title": "Takara-Tomy Transformers New Legends NL-02 Menasor (Generation 2 Deco) Figure Shipping Update",
+   "url": "https://toyhypeusa.com/2026/12/21/takara-tomy-transformers-new-legends-nl-02-menasor-generation-2-deco-figure-shipping-update/?utm_source=rss&utm_medium=rss&utm_campaign=takara-tomy-transformers-new-legends-nl-02-menasor-generation-2-deco-figure-shipping-update",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-21T21:21:10+00:00"
+  },
+  {
+   "title": "Hasbro Marvel Legends Series 6″ Avengers: Doomsday Captain American, Gambit & Shang-Chi Figures Review",
+   "url": "https://toyhypeusa.com/2026/12/21/hasbro-marvel-legends-series-avengers-doomsday-captain-american-gambit-shang-chi-figures-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-avengers-doomsday-captain-american-gambit-shang-chi-figures-review",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-21T20:55:53+00:00"
+  },
+  {
+   "title": "LEGO Monster Jam Classroom Crusher Brings School Bus Mayhem to Life",
+   "url": "https://bleedingcool.com/collectibles/lego-monster-jam-classroom-crusher-brings-school-bus-mayhem-to-life/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-21T19:22:08+00:00"
+  },
   {
    "title": "Ryu Returns to Jada Toys with New Street Fighter Alpha 3 Figure",
    "url": "https://bleedingcool.com/collectibles/ryu-returns-to-jada-toys-with-new-street-fighter-alpha-3-figure/",
@@ -251,36 +281,6 @@
    "url": "https://www.toyark.com/2026/12/17/street-fighter-alpha-3-jada-toys-chun-li-charlie-and-ryu-603945",
    "source": "The Toyark",
    "iso": "2026-12-18T03:46:57+00:00"
-  },
-  {
-   "title": "Roboto MOTU Core Celebration 4-Pack Prototype Test Shots Discovered",
-   "url": "https://toyhabits.com/roboto-motu-core-celebration-4-pack-prototype-test-shots-discovered/",
-   "source": "Toy Habits",
-   "iso": "2026-12-17T23:55:59+00:00"
-  },
-  {
-   "title": "@Hasbro Concludes 2026 with #STARWARS Fanstream Reveals",
-   "url": "https://www.actionfigureinsider.com/hasbro-concludes-2026-with-starwars-fanstream-reveals/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-17T21:57:15+00:00"
-  },
-  {
-   "title": "Four Horsemen Studios – Figura Obscura Thoth Figure Review",
-   "url": "https://toyhypeusa.com/2026/12/17/four-horsemen-studios-figura-obscura-thoth-figure-review/?utm_source=rss&utm_medium=rss&utm_campaign=four-horsemen-studios-figura-obscura-thoth-figure-review",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-17T21:32:28+00:00"
-  },
-  {
-   "title": "Shin Godzilla Joins Bandai's Monstrous Godziburst Action Figure Line",
-   "url": "https://bleedingcool.com/collectibles/shin-godzilla-joins-bandais-monstrous-godziburst-action-figure-line/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-17T20:22:09+00:00"
-  },
-  {
-   "title": "McFarlane Toys Super Friends DC Retro Warpland Superman (Red Platinum) & More Available Now",
-   "url": "https://toyhypeusa.com/2026/12/17/mcfarlane-toys-super-friends-dc-retro-warpland-superman-red-platinum-more-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mcfarlane-toys-super-friends-dc-retro-warpland-superman-red-platinum-more-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-17T20:04:38+00:00"
   }
  ],
  "trends": {
