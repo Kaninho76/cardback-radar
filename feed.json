@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-23T02:29:28+00:00",
+ "updatedISO": "2026-12-23T10:17:44+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,42 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Mattel DC Legacy Collection and Ultimate Edition Official Images Surface on Mattel Creations",
+   "url": "https://toyhabits.com/mattel-dc-legacy-collection-and-ultimate-edition-official-images-surface-on-mattel-creations/",
+   "source": "Toy Habits",
+   "iso": "2026-12-23T06:09:14+00:00"
+  },
+  {
+   "title": "Hasbro G.I. Joe Classified H.E.A.T. Viper, Flatline, Daina, Shipwreck & Hardball Figures Available Now",
+   "url": "https://toyhypeusa.com/2026/12/22/hasbro-gijoe-classified-heat-viper-flatline-daina-shipwreck-hardball-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-gijoe-classified-heat-viper-flatline-daina-shipwreck-hardball-figures-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-23T03:23:46+00:00"
+  },
+  {
+   "title": "Hasbro Marvel Legends Series 6″ Spider-Man (Marvel Holiday Special) Figure Available Now (Update)",
+   "url": "https://toyhypeusa.com/2026/12/22/hasbro-marvel-legends-series-spider-man-marvel-holiday-special-figure-available-now-update/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-spider-man-marvel-holiday-special-figure-available-now-update",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-23T03:05:01+00:00"
+  },
+  {
+   "title": "Green Lantern & The Flash Mattel DC Legacy Collection and Peacemaker Ultimate Edition First Look",
+   "url": "https://toyhabits.com/green-lantern-the-flash-mattel-dc-legacy-collection-and-peacemaker-ultimate-edition-first-look/",
+   "source": "Toy Habits",
+   "iso": "2026-12-23T02:53:36+00:00"
+  },
+  {
+   "title": "Star Wars Black Series 50th Anniversary figures showing up at Target",
+   "url": "https://toyhabits.com/star-wars-black-series-50th-anniversary-figures-showing-up-at-target/",
+   "source": "Toy Habits",
+   "iso": "2026-12-23T02:31:45+00:00"
+  },
+  {
+   "title": "Hasbro Star Wars The Black Series 6″ Gaming Greats Republic Trooper (The Old Republic) Figure Now $22.50",
+   "url": "https://toyhypeusa.com/2026/12/22/hasbro-star-wars-tbs-gaming-greats-republic-trooper-the-old-republic-figure-now-22-50/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-star-wars-tbs-gaming-greats-republic-trooper-the-old-republic-figure-now-22-50",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-23T02:29:56+00:00"
+  },
   {
    "title": "Sky Sled MOTU Chronicles Preorder",
    "url": "https://toyhabits.com/sky-sled-motu-chronicles-preorder/",
@@ -245,119 +281,83 @@
    "url": "https://bleedingcool.com/collectibles/star-wars-death-star-gunner-joins-hasbros-6-imperial-ranks/",
    "source": "Bleeding Cool",
    "iso": "2026-12-19T18:22:09+00:00"
-  },
-  {
-   "title": "New Marvel Legends Retro X-Men Figure Wave Introduces Hepzibah",
-   "url": "https://bleedingcool.com/collectibles/new-marvel-legends-retro-x-men-figure-wave-introduces-hepzibah/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-19T17:22:10+00:00"
-  },
-  {
-   "title": "Marvel Legends Storm Brings the Thunder in Retro X-Men Figure Wave",
-   "url": "https://bleedingcool.com/collectibles/marvel-legends-storm-brings-the-thunder-in-retro-x-men-figure-wave/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-19T16:22:10+00:00"
-  },
-  {
-   "title": "Exodus Joins Hasbro's Retro X-Men Marvel Legends Figure Wave",
-   "url": "https://bleedingcool.com/collectibles/exodus-joins-hasbros-retro-x-men-marvel-legends-figure-wave/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-19T15:22:10+00:00"
-  },
-  {
-   "title": "Jon \"Dutch\" Vander Takes Flight for Star Wars: The Black Series",
-   "url": "https://bleedingcool.com/collectibles/jon-dutch-vander-takes-flight-for-star-wars-the-black-series/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-19T14:21:10+00:00"
-  },
-  {
-   "title": "Hasbro Marks 2026 With Approximately $18 Million in Philanthropic Support, Powered by Employees, Fans and Community Partners",
-   "url": "https://www.actionfigureinsider.com/hasbro-marks-2026-with-approximately-18-million-in-philanthropic-support-powered-by-employees-fans-and-community-partners/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-19T12:00:37+00:00"
-  },
-  {
-   "title": "NECA McDonalds Ultimate Hamburglar Preorder",
-   "url": "https://toyhabits.com/neca-mcdonalds-ultimate-hamburglar-preorder/",
-   "source": "Toy Habits",
-   "iso": "2026-12-19T00:56:34+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-22T22:05:53+00:00",
+  "updatedISO": "2026-12-23T10:17:44+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 1026313,
-    "change": 1259
+    "perDay": 1124414,
+    "change": 1297
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
     "perDay": 14,
-    "change": 778
+    "change": 632
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 90,
-    "change": 40
+    "perDay": 94,
+    "change": 44
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1899,
-    "change": 2
+    "perDay": 1907,
+    "change": 3
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
     "perDay": 131,
-    "change": -4
+    "change": -3
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
     "perDay": 442,
-    "change": -5
+    "change": -4
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 484,
-    "change": -8
+    "perDay": 489,
+    "change": -6
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1765,
-    "change": -12
+    "perDay": 1733,
+    "change": -13
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
     "perDay": 61,
-    "change": -14
+    "change": -13
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 576,
-    "change": -24
-   },
-   {
-    "label": "Kaiju",
-    "article": "Kaiju",
-    "perDay": 811,
-    "change": -35
+    "perDay": 593,
+    "change": -21
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2276,
-    "change": -37
+    "perDay": 2205,
+    "change": -36
+   },
+   {
+    "label": "Kaiju",
+    "article": "Kaiju",
+    "perDay": 763,
+    "change": -36
    }
   ],
   "missed": []
