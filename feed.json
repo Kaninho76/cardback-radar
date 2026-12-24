@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-23T23:07:57+00:00",
+ "updatedISO": "2026-12-24T03:22:42+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "BigBadToyStore News: Naughty or Nice, Street Fighter, S.H.Figuarts, Godzilla, John Wick & More",
+   "url": "https://toyhypeusa.com/2026/12/23/bbts-naughty-or-nice-street-fighter-shfiguarts-godzilla-john-wick/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-naughty-or-nice-street-fighter-shfiguarts-godzilla-john-wick",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-24T00:35:37+00:00"
+  },
   {
    "title": "Hasbro Marvel Legends Series 6″ Avengers: Doomsday Cyclops & Thor Figures Review",
    "url": "https://toyhypeusa.com/2026/12/23/hasbro-marvel-legends-series-avengers-doomsday-cyclops-thor-figures-review/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-avengers-doomsday-cyclops-thor-figures-review",
@@ -275,12 +281,6 @@
    "url": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
    "source": "The Toyark",
    "iso": "2026-12-21T16:57:40+00:00"
-  },
-  {
-   "title": "Hot Toys Reveals Deluxe Avengers: Doomsday Steve Rogers Figure",
-   "url": "https://bleedingcool.com/collectibles/hot-toys-reveals-deluxe-avengers-doomsday-steve-rogers-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-21T16:52:09+00:00"
   }
  ],
  "trends": {
