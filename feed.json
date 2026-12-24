@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-24T03:22:42+00:00",
+ "updatedISO": "2026-12-24T11:38:09+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Bandai Namco – Dragon Ball Super Dragon Stars Dragon Ball Super Dragon Stars Super Saiyan Blue Goku vs. Hit, & Frieza 4th Form Power Up Pack Figures Available Now",
+   "url": "https://toyhypeusa.com/2026/12/24/bandai-namco-db-super-dragon-stars-db-super-dragon-stars-ss-blue-goku-vs-hit-frieza-4th-form-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=bandai-namco-db-super-dragon-stars-db-super-dragon-stars-ss-blue-goku-vs-hit-frieza-4th-form-figures-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-24T08:21:29+00:00"
+  },
   {
    "title": "BigBadToyStore News: Naughty or Nice, Street Fighter, S.H.Figuarts, Godzilla, John Wick & More",
    "url": "https://toyhypeusa.com/2026/12/23/bbts-naughty-or-nice-street-fighter-shfiguarts-godzilla-john-wick/?utm_source=rss&utm_medium=rss&utm_campaign=bbts-naughty-or-nice-street-fighter-shfiguarts-godzilla-john-wick",
@@ -275,89 +281,83 @@
    "url": "https://bleedingcool.com/collectibles/hasbro-unveils-star-wars-celebration-george-lucas-director-figure/",
    "source": "Bleeding Cool",
    "iso": "2026-12-21T17:22:09+00:00"
-  },
-  {
-   "title": "Hasbro Reveals Harry Potter HBO Series Figures and Magical Wands",
-   "url": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
-   "source": "The Toyark",
-   "iso": "2026-12-21T16:57:40+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-23T23:07:57+00:00",
+  "updatedISO": "2026-12-24T11:38:09+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 1124414,
-    "change": 1297
+    "perDay": 1142827,
+    "change": 1051
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 14,
-    "change": 632
+    "perDay": 12,
+    "change": 411
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 94,
-    "change": 44
+    "perDay": 100,
+    "change": 54
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1907,
-    "change": 3
+    "perDay": 1895,
+    "change": 2
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 131,
-    "change": -3
-   },
-   {
-    "label": "Masters of the Universe",
-    "article": "Masters_of_the_Universe",
-    "perDay": 442,
-    "change": -4
+    "perDay": 135,
+    "change": 0
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 489,
-    "change": -6
+    "perDay": 488,
+    "change": -5
    },
    {
-    "label": "Power Rangers",
-    "article": "Power_Rangers",
-    "perDay": 1733,
-    "change": -13
+    "label": "Masters of the Universe",
+    "article": "Masters_of_the_Universe",
+    "perDay": 432,
+    "change": -6
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 61,
-    "change": -13
+    "perDay": 64,
+    "change": -8
+   },
+   {
+    "label": "Power Rangers",
+    "article": "Power_Rangers",
+    "perDay": 1693,
+    "change": -15
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 593,
-    "change": -21
+    "perDay": 595,
+    "change": -19
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2205,
-    "change": -36
+    "perDay": 2139,
+    "change": -35
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 763,
-    "change": -36
+    "perDay": 753,
+    "change": -35
    }
   ],
   "missed": []
