@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-24T23:31:14+00:00",
+ "updatedISO": "2026-12-25T06:17:18+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -16,7 +16,7 @@
    "title": "REVIEW: Marvel Legends Doom Suit Spider-Man Figure (Hasbro 2027)",
    "url": "https://marveltoynews.com/review-marvel-legends-doom-suit-spider-man-figure-hasbro-2027/",
    "source": "Marvel Toy News",
-   "iso": "2026-12-24T21:54:39+00:00"
+   "iso": "2026-12-24T21:53:39+00:00"
   },
   {
    "title": "MAFEX Debuts New John Wick: Ballerina 1/12 Figure with Daniel Pine",
@@ -284,80 +284,80 @@
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-24T11:38:09+00:00",
+  "updatedISO": "2026-12-25T06:17:18+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 1142827,
-    "change": 1051
+    "perDay": 1014073,
+    "change": 579
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 12,
-    "change": 411
+    "perDay": 10,
+    "change": 264
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 100,
-    "change": 54
+    "perDay": 102,
+    "change": 56
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1895,
-    "change": 2
+    "perDay": 1913,
+    "change": 3
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 135,
-    "change": 0
+    "perDay": 138,
+    "change": 3
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 488,
-    "change": -5
-   },
-   {
-    "label": "Masters of the Universe",
-    "article": "Masters_of_the_Universe",
-    "perDay": 432,
-    "change": -6
+    "perDay": 491,
+    "change": -4
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 64,
-    "change": -8
+    "perDay": 66,
+    "change": -4
+   },
+   {
+    "label": "Masters of the Universe",
+    "article": "Masters_of_the_Universe",
+    "perDay": 436,
+    "change": -5
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1693,
-    "change": -15
+    "perDay": 1678,
+    "change": -16
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 595,
-    "change": -19
-   },
-   {
-    "label": "Godzilla",
-    "article": "Godzilla",
-    "perDay": 2139,
-    "change": -35
+    "perDay": 603,
+    "change": -17
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 753,
-    "change": -35
+    "perDay": 751,
+    "change": -33
+   },
+   {
+    "label": "Godzilla",
+    "article": "Godzilla",
+    "perDay": 2105,
+    "change": -34
    }
   ],
   "missed": []
