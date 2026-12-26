@@ -1,14 +1,14 @@
 {
- "updatedISO": "2026-12-25T19:56:19+00:00",
+ "updatedISO": "2026-12-26T00:08:48+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
+  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
