@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-26T06:04:11+00:00",
+ "updatedISO": "2026-12-26T13:19:43+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "EXODUS Debuts All-New “Who Lives Forever” Trailer at The Game Awards, Free Demo and Pre-Orders Available Now",
+   "url": "https://www.actionfigureinsider.com/exodus-debuts-all-new-who-lives-forever-trailer-at-the-game-awards-free-demo-and-pre-orders-available-now/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-26T12:00:10+00:00"
+  },
   {
    "title": "Take Flight with Sentinel's Marvel Fighting Armor Ironheart Figure",
    "url": "https://bleedingcool.com/collectibles/take-flight-with-sentinels-marvel-fighting-armor-ironheart-figure/",
@@ -275,89 +281,83 @@
    "url": "https://toyhypeusa.com/2026/12/22/takara-tomy-transformers-missing-link-vsa-hubcap-vs-bug-bite-new-legends-nl-11-burning-megatron-figures-pre-orders-update/?utm_source=rss&utm_medium=rss&utm_campaign=takara-tomy-transformers-missing-link-vsa-hubcap-vs-bug-bite-new-legends-nl-11-burning-megatron-figures-pre-orders-update",
    "source": "Toy Hype USA",
    "iso": "2026-12-22T18:00:43+00:00"
-  },
-  {
-   "title": "SDCC Addresses Hall H Policy After Marvel Studios/Wristband Issues",
-   "url": "https://bleedingcool.com/tv/sdcc-addresses-hall-h-policy-after-marvel-studios-wristband-issues/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-22T17:44:13+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-25T19:56:19+00:00",
+  "updatedISO": "2026-12-26T13:19:43+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 1014073,
-    "change": 579
+    "perDay": 889821,
+    "change": 357
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 10,
-    "change": 264
+    "perDay": 7,
+    "change": 84
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 102,
-    "change": 56
+    "perDay": 105,
+    "change": 58
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1913,
+    "perDay": 1926,
     "change": 3
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 138,
+    "perDay": 139,
     "change": 3
-   },
-   {
-    "label": "G.I. Joe",
-    "article": "G.I._Joe",
-    "perDay": 491,
-    "change": -4
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 66,
-    "change": -4
+    "perDay": 67,
+    "change": -1
+   },
+   {
+    "label": "G.I. Joe",
+    "article": "G.I._Joe",
+    "perDay": 498,
+    "change": -2
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 436,
-    "change": -5
-   },
-   {
-    "label": "Power Rangers",
-    "article": "Power_Rangers",
-    "perDay": 1678,
-    "change": -16
+    "perDay": 441,
+    "change": -4
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 603,
-    "change": -17
+    "perDay": 614,
+    "change": -15
+   },
+   {
+    "label": "Power Rangers",
+    "article": "Power_Rangers",
+    "perDay": 1662,
+    "change": -16
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
     "perDay": 751,
-    "change": -33
+    "change": -31
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 2105,
-    "change": -34
+    "perDay": 2037,
+    "change": -35
    }
   ],
   "missed": []
