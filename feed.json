@@ -1,17 +1,23 @@
 {
- "updatedISO": "2026-12-27T01:39:13+00:00",
+ "updatedISO": "2026-12-27T08:56:10+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "New Mattel DC 1/12 Scale Super Powers Showing Up At Target",
+   "url": "https://toyhabits.com/new-mattel-dc-super-powers-twelfth-scale-showing-up-at-target/",
+   "source": "Toy Habits",
+   "iso": "2026-12-27T03:41:04+00:00"
+  },
   {
    "title": "Hiya Toys Godzilla vs. Kong Exquisite Basic+ Heat Ray Godzilla PX Previews Exclusive Figure Pre-Orders",
    "url": "https://toyhypeusa.com/2026/12/26/hiya-toys-godzilla-vs-kong-exquisite-basic-heat-ray-godzilla-px-previews-exclusive-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hiya-toys-godzilla-vs-kong-exquisite-basic-heat-ray-godzilla-px-previews-exclusive-figure-pre-orders",
@@ -275,12 +281,6 @@
    "url": "https://bleedingcool.com/collectibles/hasbro-brings-c-3po-back-to-star-wars-the-vintage-collection-for-2027/",
    "source": "Bleeding Cool",
    "iso": "2026-12-22T19:22:09+00:00"
-  },
-  {
-   "title": "Charlie Nash Joins Jada Toys New Street Fighter Alpha 3 Collection",
-   "url": "https://bleedingcool.com/collectibles/charlie-nash-joins-jada-toys-new-street-fighter-alpha-3-collection/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-22T18:21:08+00:00"
   }
  ],
  "trends": {
