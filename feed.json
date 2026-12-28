@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-28T01:15:57+00:00",
+ "updatedISO": "2026-12-28T08:18:45+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,24 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Four Horsemen Studios – Mythic Legions: Scarlet Abyss Figures Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/28/four-horsemen-studios-mythic-legions-scarlet-abyss-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=four-horsemen-studios-mythic-legions-scarlet-abyss-figures-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-28T05:17:43+00:00"
+  },
+  {
+   "title": "Stan Lee’s The Femizons, First Introduced by Marvel Comics, Headlines the Omniverse Collection Sale of More Than 200 IP Assets",
+   "url": "https://www.actionfigureinsider.com/stan-lees-the-femizons-first-introduced-by-marvel-comics-headlines-the-omniverse-collection-sale-of-more-than-200-ip-assets/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-28T05:02:14+00:00"
+  },
+  {
+   "title": "Hasbro Marvel Legends Series 6″ Astonishing X-Men Cyclops & Wolverine Figures Set Available Now",
+   "url": "https://toyhypeusa.com/2026/12/28/hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-28T05:01:24+00:00"
+  },
   {
    "title": "McFarlane Toys DC Multiverse Green Lantern Corps Ghr’ll, Medphyll & Naut Ke Figures Available Now",
    "url": "https://toyhypeusa.com/2026/12/27/mcfarlane-toys-dc-multiverse-green-lantern-corps-ghrll-medphyll-naut-ke-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mcfarlane-toys-dc-multiverse-green-lantern-corps-ghrll-medphyll-naut-ke-figures-available-now",
@@ -263,101 +281,83 @@
    "url": "https://toyhypeusa.com/2026/12/22/hasbro-marvel-legends-series-spider-man-marvel-holiday-special-figure-available-now-update/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-spider-man-marvel-holiday-special-figure-available-now-update",
    "source": "Toy Hype USA",
    "iso": "2026-12-23T03:05:01+00:00"
-  },
-  {
-   "title": "Green Lantern & The Flash Mattel DC Legacy Collection and Peacemaker Ultimate Edition First Look",
-   "url": "https://toyhabits.com/green-lantern-the-flash-mattel-dc-legacy-collection-and-peacemaker-ultimate-edition-first-look/",
-   "source": "Toy Habits",
-   "iso": "2026-12-23T02:53:36+00:00"
-  },
-  {
-   "title": "Star Wars Black Series 50th Anniversary figures showing up at Target",
-   "url": "https://toyhabits.com/star-wars-black-series-50th-anniversary-figures-showing-up-at-target/",
-   "source": "Toy Habits",
-   "iso": "2026-12-23T02:31:45+00:00"
-  },
-  {
-   "title": "Hasbro Star Wars The Black Series 6″ Gaming Greats Republic Trooper (The Old Republic) Figure Now $22.50",
-   "url": "https://toyhypeusa.com/2026/12/22/hasbro-star-wars-tbs-gaming-greats-republic-trooper-the-old-republic-figure-now-22-50/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-star-wars-tbs-gaming-greats-republic-trooper-the-old-republic-figure-now-22-50",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-23T02:29:56+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-27T16:19:19+00:00",
+  "updatedISO": "2026-12-28T08:18:45+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 755567,
-    "change": 214
+    "perDay": 654967,
+    "change": 135
    },
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 105,
-    "change": 54
-   },
-   {
-    "label": "Transformers",
-    "article": "Transformers_(franchise)",
-    "perDay": 5,
-    "change": 25
-   },
-   {
-    "label": "TMNT",
-    "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1943,
-    "change": 4
-   },
-   {
-    "label": "Actiefiguren",
-    "article": "Action_figure",
-    "perDay": 139,
-    "change": 3
-   },
-   {
-    "label": "Masters of the Universe",
-    "article": "Masters_of_the_Universe",
-    "perDay": 463,
-    "change": 1
+    "perDay": 109,
+    "change": 57
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 68,
-    "change": 1
+    "perDay": 71,
+    "change": 7
+   },
+   {
+    "label": "TMNT",
+    "article": "Teenage_Mutant_Ninja_Turtles",
+    "perDay": 1975,
+    "change": 6
+   },
+   {
+    "label": "Masters of the Universe",
+    "article": "Masters_of_the_Universe",
+    "perDay": 482,
+    "change": 5
+   },
+   {
+    "label": "Transformers",
+    "article": "Transformers_(franchise)",
+    "perDay": 4,
+    "change": 2
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 511,
+    "perDay": 516,
+    "change": 1
+   },
+   {
+    "label": "Actiefiguren",
+    "article": "Action_figure",
+    "perDay": 134,
     "change": 0
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 640,
-    "change": -11
+    "perDay": 673,
+    "change": -6
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1651,
-    "change": -17
+    "perDay": 1668,
+    "change": -16
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 735,
-    "change": -31
+    "perDay": 727,
+    "change": -30
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 1998,
-    "change": -35
+    "perDay": 1971,
+    "change": -34
    }
   ],
   "missed": []
