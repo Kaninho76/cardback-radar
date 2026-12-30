@@ -1,17 +1,53 @@
 {
- "updatedISO": "2026-12-30T16:13:29+00:00",
+ "updatedISO": "2026-12-30T22:13:47+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
-  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500"
+  "The Toyark: HTTP 403",
+  "The Fwoosh: HTTP 500",
+  "Toy Habits: URLError"
  ],
  "items": [
+  {
+   "title": "Mattel Brings Derpy Tiger to Their 6\" KPop Demon Hunters Figure Line",
+   "url": "https://bleedingcool.com/collectibles/mattel-brings-derpy-tiger-to-their-6-kpop-demon-hunters-figure-line/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-30T18:22:08+00:00"
+  },
+  {
+   "title": "Four Horsemen Studios Reveals Infinite Legions Manglord with Mordle",
+   "url": "https://bleedingcool.com/collectibles/four-horsemen-studios-reveals-infinite-legions-manglord-with-mordle/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-30T17:23:08+00:00"
+  },
+  {
+   "title": "Super7 ThunderCats Ultimates! Hammerhand (Cartoon First Appearance) Figure Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/30/super7-thundercats-ultimates-hammerhand-cartoon-first-appearance-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=super7-thundercats-ultimates-hammerhand-cartoon-first-appearance-figure-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-30T17:21:48+00:00"
+  },
+  {
+   "title": "Beast Kingdom DC Comics Absolute Batman DAH-186 Dynamic 8ction Heroes Figure Pre-Orders",
+   "url": "https://toyhypeusa.com/2026/12/30/beast-kingdom-dc-comics-absolute-batman-dah-186-dynamic-8ction-heroes-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=beast-kingdom-dc-comics-absolute-batman-dah-186-dynamic-8ction-heroes-figure-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-30T16:52:56+00:00"
+  },
+  {
+   "title": "Hasbro Transformers: Age of the Primes Cybershark Figure Available Now",
+   "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-age-of-the-primes-cybershark-figure-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-age-of-the-primes-cybershark-figure-available-now",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-30T16:27:25+00:00"
+  },
+  {
+   "title": "Super7 Debuts Invincible Mark Grayson (Black & Blue Shirt) DX Figure",
+   "url": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+   "source": "Bleeding Cool",
+   "iso": "2026-12-30T16:23:08+00:00"
+  },
   {
    "title": "Atom Eve Joins the Fight with Super7's Newest Invincible DX Figure",
    "url": "https://bleedingcool.com/collectibles/atom-eve-joins-the-fight-with-super7s-newest-invincible-dx-figure/",
@@ -245,46 +281,10 @@
    "url": "https://toyhypeusa.com/2026/12/28/hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now",
    "source": "Toy Hype USA",
    "iso": "2026-12-28T05:01:24+00:00"
-  },
-  {
-   "title": "McFarlane Toys DC Multiverse Green Lantern Corps Ghr’ll, Medphyll & Naut Ke Figures Available Now",
-   "url": "https://toyhypeusa.com/2026/12/27/mcfarlane-toys-dc-multiverse-green-lantern-corps-ghrll-medphyll-naut-ke-figures-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mcfarlane-toys-dc-multiverse-green-lantern-corps-ghrll-medphyll-naut-ke-figures-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-28T01:06:21+00:00"
-  },
-  {
-   "title": "HeatBoys – Teenage Mutant Ninja Turtles Donatello Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/27/heatboys-tmnt-donatello-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=heatboys-tmnt-donatello-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-28T00:32:32+00:00"
-  },
-  {
-   "title": "Blokees Crosses Mega Man Worlds with New Galaxy S Dimension Cross",
-   "url": "https://bleedingcool.com/collectibles/blokees-crosses-mega-man-worlds-with-new-galaxy-s-dimension-cross/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-27T17:52:07+00:00"
-  },
-  {
-   "title": "Blokees Star Wars Maul – Shadow Lord Champion Class Coming Soon",
-   "url": "https://bleedingcool.com/collectibles/blokees-star-wars-maul-shadow-lord-champion-class-coming-soon/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-27T16:23:08+00:00"
-  },
-  {
-   "title": "BigBadWorkShop x Fresh Monkey Fiction – The Naughty or Nice Collection Wave 5 Figures Campaign Gets Funded",
-   "url": "https://toyhypeusa.com/2026/12/27/bigbadworkshop-x-fresh-monkey-fiction-the-naughty-or-nice-collection-wave-5-figures-campaign-gets-funded/?utm_source=rss&utm_medium=rss&utm_campaign=bigbadworkshop-x-fresh-monkey-fiction-the-naughty-or-nice-collection-wave-5-figures-campaign-gets-funded",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-27T14:37:08+00:00"
-  },
-  {
-   "title": "New Mattel DC 1/12 Scale Super Powers Showing Up At Target",
-   "url": "https://toyhabits.com/new-mattel-dc-super-powers-twelfth-scale-showing-up-at-target/",
-   "source": "Toy Habits",
-   "iso": "2026-12-27T03:41:04+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-30T08:00:06+00:00",
+  "updatedISO": "2026-12-30T22:13:47+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
