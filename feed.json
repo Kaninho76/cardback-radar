@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-30T00:45:58+00:00",
+ "updatedISO": "2026-12-30T08:00:06+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,18 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Post-Christmas Shopping Part 1 – Twas the Night After Christmas",
+   "url": "https://www.actionfigureinsider.com/post-christmas-shopping-part-1-twas-the-night-after-christmas/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-30T05:56:43+00:00"
+  },
+  {
+   "title": "Ramen Toy Expands Makina Into 6-Inch Scale Plus New Shin Makina Switchblade Prototype Images",
+   "url": "https://toyhabits.com/ramen-toy-expands-makina-into-6-inch-scale-plus-new-shin-makina-switchblade-prototype-images/",
+   "source": "Toy Habits",
+   "iso": "2026-12-30T02:43:11+00:00"
+  },
   {
    "title": "Mattel: Masters of the Universe Origins Snake Mountain Version 2 Playset Available Now",
    "url": "https://toyhypeusa.com/2026/12/29/mattel-motu-origins-snake-mountain-version-2-playset-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-origins-snake-mountain-version-2-playset-available-now",
@@ -29,6 +41,12 @@
    "url": "https://toyhabits.com/formo-toys-warriors-of-the-galaxy-chug-hug-convention-exclusive/",
    "source": "Toy Habits",
    "iso": "2026-12-29T23:47:27+00:00"
+  },
+  {
+   "title": "Update: Battle for Subternia MOTU Core Wave 1 Preorder",
+   "url": "https://toyhabits.com/battle-for-subternia-motu-core-wave-1-preorder/",
+   "source": "Toy Habits",
+   "iso": "2026-12-29T23:09:34+00:00"
   },
   {
    "title": "Hiya Toys Godzilla x Kong: The New Empire Evolved Godzilla (Heat Ray) PX Previews Exclusive Figure Pre-Orders",
@@ -263,101 +281,83 @@
    "url": "https://bleedingcool.com/collectibles/hot-toys-brings-spider-man-3s-epic-finale-to-life-with-new-figure/",
    "source": "Bleeding Cool",
    "iso": "2026-12-25T16:22:09+00:00"
-  },
-  {
-   "title": "Hasbro Unveils New Harry Potter (HBO Original Series) 5\" Figure",
-   "url": "https://bleedingcool.com/collectibles/hasbro-unveils-new-harry-potter-hbo-original-series-5-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-25T15:22:09+00:00"
-  },
-  {
-   "title": "Ron Weasley Joins Hasbro's New Wave of Harry Potter (HBO) Figures",
-   "url": "https://bleedingcool.com/collectibles/ron-weasley-joins-hasbros-new-wave-of-harry-potter-hbo-figures/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-25T14:22:09+00:00"
-  },
-  {
-   "title": "Cast a Spell with Hasbro's New Harry Potter (HBO) Hermione 5\" Figure",
-   "url": "https://bleedingcool.com/collectibles/cast-a-spell-with-hasbros-new-harry-potter-hbo-hermione-5-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-25T13:22:09+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-29T18:55:37+00:00",
+  "updatedISO": "2026-12-30T08:00:06+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
-    "label": "Avengers: Doomsday",
-    "article": "Avengers:_Doomsday",
-    "perDay": 573275,
-    "change": 84
-   },
-   {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 109,
-    "change": 53
+    "perDay": 113,
+    "change": 55
    },
    {
-    "label": "McFarlane Toys",
-    "article": "McFarlane_Toys",
-    "perDay": 72,
-    "change": 7
-   },
-   {
-    "label": "TMNT",
-    "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 1979,
-    "change": 6
+    "label": "Avengers: Doomsday",
+    "article": "Avengers:_Doomsday",
+    "perDay": 501706,
+    "change": 47
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 487,
-    "change": 5
+    "perDay": 506,
+    "change": 10
+   },
+   {
+    "label": "McFarlane Toys",
+    "article": "McFarlane_Toys",
+    "perDay": 74,
+    "change": 10
+   },
+   {
+    "label": "TMNT",
+    "article": "Teenage_Mutant_Ninja_Turtles",
+    "perDay": 2028,
+    "change": 9
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 512,
-    "change": 0
+    "perDay": 516,
+    "change": 1
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 680,
-    "change": -4
+    "perDay": 682,
+    "change": -3
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 124,
-    "change": -9
+    "perDay": 122,
+    "change": -11
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1682,
-    "change": -15
+    "perDay": 1701,
+    "change": -13
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 733,
-    "change": -28
+    "perDay": 752,
+    "change": -24
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 1967,
-    "change": -33
+    "perDay": 1950,
+    "change": -31
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
-    "perDay": 3,
-    "change": -42
+    "perDay": 2,
+    "change": -63
    }
   ],
   "missed": []
