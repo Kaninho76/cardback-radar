@@ -1,5 +1,5 @@
 {
- "updatedISO": "2026-12-31T02:48:10+00:00",
+ "updatedISO": "2026-12-31T11:10:30+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
@@ -12,6 +12,12 @@
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "AFI Flashback: Mattel DC Universe Classics Commercial #1",
+   "url": "https://www.actionfigureinsider.com/afi-flashback-mattel-dc-universe-classics-commercial-1/",
+   "source": "Action Figure Insider",
+   "iso": "2026-12-31T05:56:22+00:00"
+  },
   {
    "title": "Hasbro Transformers Studio Series ’86 Soundwave Figure Update",
    "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-studio-series-86-soundwave-figure-update/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-studio-series-86-soundwave-figure-update",
@@ -275,83 +281,77 @@
    "url": "https://www.toyark.com/2026/12/28/neca-12-days-of-downloads-2026-days-9-12-604177",
    "source": "The Toyark",
    "iso": "2026-12-28T12:53:00+00:00"
-  },
-  {
-   "title": "Godzilla vs Destroyah – Hiya Toys Burning Godzilla",
-   "url": "https://www.toyark.com/2026/12/28/godzilla-vs-destroyah-hiya-toys-burning-godzilla-604166",
-   "source": "The Toyark",
-   "iso": "2026-12-28T12:42:23+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2026-12-30T22:13:47+00:00",
+  "updatedISO": "2026-12-31T11:10:30+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 113,
-    "change": 55
+    "perDay": 112,
+    "change": 48
    },
    {
     "label": "Avengers: Doomsday",
     "article": "Avengers:_Doomsday",
-    "perDay": 501706,
-    "change": 47
+    "perDay": 445773,
+    "change": 23
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 506,
-    "change": 10
-   },
-   {
-    "label": "McFarlane Toys",
-    "article": "McFarlane_Toys",
-    "perDay": 74,
-    "change": 10
+    "perDay": 513,
+    "change": 12
    },
    {
     "label": "TMNT",
     "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 2028,
-    "change": 9
+    "perDay": 2035,
+    "change": 8
+   },
+   {
+    "label": "McFarlane Toys",
+    "article": "McFarlane_Toys",
+    "perDay": 72,
+    "change": 5
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 516,
+    "perDay": 519,
     "change": 1
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 682,
-    "change": -3
-   },
-   {
-    "label": "Actiefiguren",
-    "article": "Action_figure",
-    "perDay": 122,
-    "change": -11
+    "perDay": 692,
+    "change": 0
    },
    {
     "label": "Power Rangers",
     "article": "Power_Rangers",
-    "perDay": 1701,
-    "change": -13
+    "perDay": 1720,
+    "change": -12
+   },
+   {
+    "label": "Actiefiguren",
+    "article": "Action_figure",
+    "perDay": 120,
+    "change": -12
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 752,
-    "change": -24
+    "perDay": 749,
+    "change": -22
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 1950,
-    "change": -31
+    "perDay": 1966,
+    "change": -29
    },
    {
     "label": "Transformers",
