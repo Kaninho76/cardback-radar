@@ -1,22 +1,40 @@
 {
- "updatedISO": "2026-12-30T22:13:47+00:00",
+ "updatedISO": "2026-12-31T02:48:10+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Hasbro Transformers Studio Series ’86 Soundwave Figure Update",
+   "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-studio-series-86-soundwave-figure-update/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-studio-series-86-soundwave-figure-update",
+   "source": "Toy Hype USA",
+   "iso": "2026-12-31T00:07:22+00:00"
+  },
+  {
+   "title": "Battle Armor Skeletor MOTU Origins Sketch Book Series In-Hand Images",
+   "url": "https://toyhabits.com/battle-armor-skeletor-motu-origins-sketch-book-series-in-hand-images/",
+   "source": "Toy Habits",
+   "iso": "2026-12-30T22:37:57+00:00"
+  },
   {
    "title": "Mattel Brings Derpy Tiger to Their 6\" KPop Demon Hunters Figure Line",
    "url": "https://bleedingcool.com/collectibles/mattel-brings-derpy-tiger-to-their-6-kpop-demon-hunters-figure-line/",
    "source": "Bleeding Cool",
    "iso": "2026-12-30T18:22:08+00:00"
+  },
+  {
+   "title": "Super7 ThunderCats Hammerhand Cartoon First Appearance Preorder",
+   "url": "https://toyhabits.com/super7-thundercats-hammerhand-cartoon-first-appearance-preorder/",
+   "source": "Toy Habits",
+   "iso": "2026-12-30T17:38:36+00:00"
   },
   {
    "title": "Four Horsemen Studios Reveals Infinite Legions Manglord with Mordle",
@@ -37,7 +55,7 @@
    "iso": "2026-12-30T16:52:56+00:00"
   },
   {
-   "title": "Hasbro Transformers: Age of the Primes Cybershark Figure Available Now",
+   "title": "Hasbro Transformers: Age of the Primes Cybershark Figure Available Now (Updated 7:20 PM EST)",
    "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-age-of-the-primes-cybershark-figure-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-age-of-the-primes-cybershark-figure-available-now",
    "source": "Toy Hype USA",
    "iso": "2026-12-30T16:27:25+00:00"
@@ -263,24 +281,6 @@
    "url": "https://www.toyark.com/2026/12/28/godzilla-vs-destroyah-hiya-toys-burning-godzilla-604166",
    "source": "The Toyark",
    "iso": "2026-12-28T12:42:23+00:00"
-  },
-  {
-   "title": "Four Horsemen Studios – Mythic Legions: Scarlet Abyss Figures Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/28/four-horsemen-studios-mythic-legions-scarlet-abyss-figures-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=four-horsemen-studios-mythic-legions-scarlet-abyss-figures-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-28T05:17:43+00:00"
-  },
-  {
-   "title": "Stan Lee’s The Femizons, First Introduced by Marvel Comics, Headlines the Omniverse Collection Sale of More Than 200 IP Assets",
-   "url": "https://www.actionfigureinsider.com/stan-lees-the-femizons-first-introduced-by-marvel-comics-headlines-the-omniverse-collection-sale-of-more-than-200-ip-assets/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-28T05:02:14+00:00"
-  },
-  {
-   "title": "Hasbro Marvel Legends Series 6″ Astonishing X-Men Cyclops & Wolverine Figures Set Available Now",
-   "url": "https://toyhypeusa.com/2026/12/28/hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-marvel-legends-series-astonishing-xmen-cyclops-wolverine-figures-set-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-28T05:01:24+00:00"
   }
  ],
  "trends": {
