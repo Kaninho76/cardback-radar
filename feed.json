@@ -1,17 +1,71 @@
 {
- "updatedISO": "2027-01-01T08:29:11+00:00",
+ "updatedISO": "2027-01-01T17:32:45+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Super7 Reveals New Backyard Sports David \"Big Papi\" Ortiz Diorama",
+   "url": "https://bleedingcool.com/collectibles/super7-reveals-new-backyard-sports-david-big-papi-ortiz-diorama/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T17:22:10+00:00"
+  },
+  {
+   "title": "Justice League Unlimited Mattel DC Legacy Collection Wave 1 Preorders",
+   "url": "https://toyhabits.com/justice-league-unlimited-mattel-dc-legacy-collection-wave-1-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T17:18:59+00:00"
+  },
+  {
+   "title": "Mattel Masters of the Universe Chronicles Goat Man Deluxe (2026 Movie) Figure Pre-Orders",
+   "url": "https://toyhypeusa.com/2027/01/01/mattel-motu-chronicles-goat-man-deluxe-2026-movie-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-chronicles-goat-man-deluxe-2026-movie-figure-pre-orders",
+   "source": "Toy Hype USA",
+   "iso": "2027-01-01T17:06:04+00:00"
+  },
+  {
+   "title": "Superman with Krypto and Peacemaker with Eagly Mattel DC Ultimate Edition Preorders",
+   "url": "https://toyhabits.com/superman-with-krypto-and-peacemaker-with-eagly-mattel-dc-ultimate-edition-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T17:00:05+00:00"
+  },
+  {
+   "title": "Infinite Crisis Mongul Build-A-Figure Wave 2 Mattel DC Legacy Collection Preorders",
+   "url": "https://toyhabits.com/infinite-crisis-mongul-build-a-figure-wave-2-mattel-dc-legacy-collection-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T16:47:38+00:00"
+  },
+  {
+   "title": "Mattel WWE Greatest Hits Elite Collection & Ultimate Edition 35 Figures Pre-Orders For January 1st, 2027",
+   "url": "https://toyhypeusa.com/2027/01/01/mattel-wwe-greatest-hits-elite-collection-ultimate-edition-35-figures-pre-orders-for-january-1st-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-wwe-greatest-hits-elite-collection-ultimate-edition-35-figures-pre-orders-for-january-1st-2027",
+   "source": "Toy Hype USA",
+   "iso": "2027-01-01T16:38:03+00:00"
+  },
+  {
+   "title": "Super7 Brings Backyard Sports to Life with New 3-Inch Blind Boxes",
+   "url": "https://bleedingcool.com/collectibles/super7-brings-backyard-sports-to-life-with-new-3-inch-blind-boxes/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T16:23:10+00:00"
+  },
+  {
+   "title": "Peacemaker Build-A-Figure Wave and Vigilante Special Edition Mattel DC Legacy Collection Preorders",
+   "url": "https://toyhabits.com/peacemaker-build-a-figure-wave-and-vigilante-special-edition-mattel-dc-legacy-collection-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T16:23:04+00:00"
+  },
+  {
+   "title": "KPop Demon Hunters Derpy Tiger In The Daily LITG, 1st Of January 2027",
+   "url": "https://bleedingcool.com/collectibles/kpop-demon-hunters-derpy-tiger-in-the-daily-litg-1st-of-january-2027/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T10:57:10+00:00"
+  },
   {
    "title": "Lobo x Webstor MOTU Origins DC Crossover Prototype In-Hand Images",
    "url": "https://toyhabits.com/lobo-x-webstor-motu-origins-dc-crossover-prototype-in-hand-images/",
@@ -55,7 +109,7 @@
    "iso": "2026-12-31T19:22:08+00:00"
   },
   {
-   "title": "Mattel Jurassic World Hammond Collection Duncan Kincaid Figure & ’93 Jeep Wrangler Vehicle Pre-Orders",
+   "title": "Mattel Jurassic World Hammond Collection Duncan Kincaid Figure & ’93 Jeep Wrangler Vehicle Pre-Orders (Updated)",
    "url": "https://toyhypeusa.com/2026/12/31/mattel-jurassic-world-hammond-collection-duncan-kincaid-figure-93-jeep-wrangler-vehicle-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-jurassic-world-hammond-collection-duncan-kincaid-figure-93-jeep-wrangler-vehicle-pre-orders",
    "source": "Toy Hype USA",
    "iso": "2026-12-31T19:06:48+00:00"
@@ -227,64 +281,10 @@
    "url": "https://toyhypeusa.com/2026/12/29/mattel-motu-origins-snake-mountain-version-2-playset-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-origins-snake-mountain-version-2-playset-available-now",
    "source": "Toy Hype USA",
    "iso": "2026-12-30T00:34:21+00:00"
-  },
-  {
-   "title": "MMMToys – Multi-layer Steel Structure Ladder 1/12 Scale Diorama",
-   "url": "https://toyhypeusa.com/2026/12/29/mmmtoys-multi-layer-steel-structure-ladder-1-12-scale-diorama/?utm_source=rss&utm_medium=rss&utm_campaign=mmmtoys-multi-layer-steel-structure-ladder-1-12-scale-diorama",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-29T23:56:41+00:00"
-  },
-  {
-   "title": "Formo Toys Warriors of the Galaxy Chug Hug Convention Exclusive",
-   "url": "https://toyhabits.com/formo-toys-warriors-of-the-galaxy-chug-hug-convention-exclusive/",
-   "source": "Toy Habits",
-   "iso": "2026-12-29T23:47:27+00:00"
-  },
-  {
-   "title": "Update: Battle for Subternia MOTU Core Wave 1 Preorder",
-   "url": "https://toyhabits.com/battle-for-subternia-motu-core-wave-1-preorder/",
-   "source": "Toy Habits",
-   "iso": "2026-12-29T23:09:34+00:00"
-  },
-  {
-   "title": "Hiya Toys Godzilla x Kong: The New Empire Evolved Godzilla (Heat Ray) PX Previews Exclusive Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/29/hiya-toys-godzilla-x-kong-the-new-empire-evolved-godzilla-heat-ray-px-previews-exclusive-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=hiya-toys-godzilla-x-kong-the-new-empire-evolved-godzilla-heat-ray-px-previews-exclusive-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-29T19:27:56+00:00"
-  },
-  {
-   "title": "Dark Magic Rises with Mythic Legions: Scarlet Abyss Liao Bluddspel",
-   "url": "https://bleedingcool.com/collectibles/dark-magic-rises-with-mythic-legions-scarlet-abyss-liao-bluddspel/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-29T19:22:08+00:00"
-  },
-  {
-   "title": "52Toys Universal Monsters Lightning Dance Series Frankenstein’s Monster 1/12 Scale Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/29/52toys-universal-monsters-lightning-dance-series-frankensteins-monster-1-12-scale-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=52toys-universal-monsters-lightning-dance-series-frankensteins-monster-1-12-scale-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-29T19:12:44+00:00"
-  },
-  {
-   "title": "Mythic Legions: Scarlet Abyss Introduces the Mystical Jun Drakkosyr",
-   "url": "https://bleedingcool.com/collectibles/mythic-legions-scarlet-abyss-introduces-the-mystical-jun-drakkosyr/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-29T18:23:08+00:00"
-  },
-  {
-   "title": "Enter the Dark with the Mythic Legions: Scarlet Abyss Vespyx Figure",
-   "url": "https://bleedingcool.com/collectibles/enter-the-dark-with-the-mythic-legions-scarlet-abyss-vespyx-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-29T17:22:08+00:00"
-  },
-  {
-   "title": "Crown Prince Wei Drakkosyr Joins Mythic Legions: Scarlet Abyss",
-   "url": "https://bleedingcool.com/collectibles/crown-prince-wei-drakkosyr-joins-mythic-legions-scarlet-abyss/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-29T16:22:07+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2027-01-01T00:46:15+00:00",
+  "updatedISO": "2027-01-01T17:32:45+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
