@@ -1,17 +1,41 @@
 {
- "updatedISO": "2027-01-01T17:32:45+00:00",
+ "updatedISO": "2027-01-01T23:48:24+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
-  "The Toyark",
-  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Fwoosh: HTTP 500"
+  "The Toyark: HTTP 403",
+  "The Fwoosh: HTTP 500",
+  "Toy Habits: URLError"
  ],
  "items": [
+  {
+   "title": "Wallace And Gromit (And Transformers) In London",
+   "url": "https://bleedingcool.com/collectibles/wallace-and-gromit-and-transformers-in-london/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T21:39:09+00:00"
+  },
+  {
+   "title": "Backyard Sports Icon Pablo Sanchez Comes to Super7 with New Diorama",
+   "url": "https://bleedingcool.com/collectibles/backyard-sports-icon-pablo-sanchez-comes-to-super7-with-new-diorama/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T19:52:09+00:00"
+  },
+  {
+   "title": "Mattel DC Figures Pre-Orders For January 1st, 2026",
+   "url": "https://toyhypeusa.com/2027/01/01/mattel-dc-figures-pre-orders-for-january-1st-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-dc-figures-pre-orders-for-january-1st-2026",
+   "source": "Toy Hype USA",
+   "iso": "2027-01-01T19:03:39+00:00"
+  },
+  {
+   "title": "Backyard Sports Goes Pocket-Sized with New 3-Pack from Super7",
+   "url": "https://bleedingcool.com/collectibles/backyard-sports-goes-pocket-sized-with-new-3-pack-from-super7/",
+   "source": "Bleeding Cool",
+   "iso": "2027-01-01T18:22:09+00:00"
+  },
   {
    "title": "Super7 Reveals New Backyard Sports David \"Big Papi\" Ortiz Diorama",
    "url": "https://bleedingcool.com/collectibles/super7-reveals-new-backyard-sports-david-big-papi-ortiz-diorama/",
@@ -257,30 +281,6 @@
    "url": "https://toyhypeusa.com/2026/12/30/blitzway-voltron-defender-of-the-universe-carbotix-precision-masterpiece-mini-voltron-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=blitzway-voltron-defender-of-the-universe-carbotix-precision-masterpiece-mini-voltron-figure-pre-orders",
    "source": "Toy Hype USA",
    "iso": "2026-12-30T13:00:27+00:00"
-  },
-  {
-   "title": "Universal Monsters – 52Toys Lightning Dance Series Frankenstein’s Monster",
-   "url": "https://www.toyark.com/2026/12/30/universal-monsters-52toys-lightning-dance-series-frankensteins-monster-604190",
-   "source": "The Toyark",
-   "iso": "2026-12-30T12:54:43+00:00"
-  },
-  {
-   "title": "Post-Christmas Shopping Part 1 – Twas the Night After Christmas",
-   "url": "https://www.actionfigureinsider.com/post-christmas-shopping-part-1-twas-the-night-after-christmas/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-30T05:56:43+00:00"
-  },
-  {
-   "title": "Ramen Toy Expands Makina Into 6-Inch Scale Plus New Shin Makina Switchblade Prototype Images",
-   "url": "https://toyhabits.com/ramen-toy-expands-makina-into-6-inch-scale-plus-new-shin-makina-switchblade-prototype-images/",
-   "source": "Toy Habits",
-   "iso": "2026-12-30T02:43:11+00:00"
-  },
-  {
-   "title": "Mattel: Masters of the Universe Origins Snake Mountain Version 2 Playset Available Now",
-   "url": "https://toyhypeusa.com/2026/12/29/mattel-motu-origins-snake-mountain-version-2-playset-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-origins-snake-mountain-version-2-playset-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-30T00:34:21+00:00"
   }
  ],
  "trends": {
