@@ -1,17 +1,41 @@
 {
- "updatedISO": "2027-01-01T23:48:24+00:00",
+ "updatedISO": "2027-01-02T06:37:55+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
   "The Toyark: HTTP 403",
-  "The Fwoosh: HTTP 500",
-  "Toy Habits: URLError"
+  "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Sky Sled MOTU Chronicles Official Images and Details",
+   "url": "https://toyhabits.com/sky-sled-motu-chronicles-official-images-and-details/",
+   "source": "Toy Habits",
+   "iso": "2027-01-02T01:49:50+00:00"
+  },
+  {
+   "title": "MOTU Origins BAF Wave 2 Full Official Image Set Still Leaves Us With Questions",
+   "url": "https://toyhabits.com/motu-origins-baf-wave-2-full-official-image-set-still-leaves-us-with-questions/",
+   "source": "Toy Habits",
+   "iso": "2027-01-02T01:35:35+00:00"
+  },
+  {
+   "title": "Mattel DC Super Powers Wave 1 Firestorm In Hand Images",
+   "url": "https://toyhabits.com/mattel-dc-super-powers-wave-1-firestorm-in-hand-images/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T23:26:40+00:00"
+  },
+  {
+   "title": "Mattel DC Super Powers Wave 2 Livestream Reveal",
+   "url": "https://toyhabits.com/mattel-dc-super-powers-wave-2-livestream-reveal/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T22:48:24+00:00"
+  },
   {
    "title": "Wallace And Gromit (And Transformers) In London",
    "url": "https://bleedingcool.com/collectibles/wallace-and-gromit-and-transformers-in-london/",
@@ -19,10 +43,64 @@
    "iso": "2027-01-01T21:39:09+00:00"
   },
   {
+   "title": "Mattel DC All In Legacy Collection Wave 2 Preorders",
+   "url": "https://toyhabits.com/mattel-dc-all-in-legacy-collection-wave-2-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T20:20:43+00:00"
+  },
+  {
+   "title": "Mattel DC Legacy Collection DC vs. Vampires Retailer Exclusives Revealed at NYCC 2026",
+   "url": "https://toyhabits.com/mattel-dc-legacy-collection-dc-vs-vampires-nycc-2026-booth-tour/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T20:04:43+00:00"
+  },
+  {
+   "title": "DC vs. Vampires Mattel DC Legacy Collection Retailer Exclusive Preorders",
+   "url": "https://toyhabits.com/dc-vs-vampires-mattel-dc-legacy-collection-retailer-exclusive-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T20:03:32+00:00"
+  },
+  {
    "title": "Backyard Sports Icon Pablo Sanchez Comes to Super7 with New Diorama",
    "url": "https://bleedingcool.com/collectibles/backyard-sports-icon-pablo-sanchez-comes-to-super7-with-new-diorama/",
    "source": "Bleeding Cool",
    "iso": "2027-01-01T19:52:09+00:00"
+  },
+  {
+   "title": "Mattel DC Super Powers Legacy Collection Target Exclusive Preorders",
+   "url": "https://toyhabits.com/mattel-dc-super-powers-legacy-collection-target-exclusive-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T19:20:00+00:00"
+  },
+  {
+   "title": "Justice League Unlimited Mattel DC Legacy Collection Wave 1 Preorders",
+   "url": "https://toyhabits.com/justice-league-unlimited-mattel-dc-legacy-collection-wave-1-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T19:18:00+00:00"
+  },
+  {
+   "title": "Infinite Crisis Mongul Build-A-Figure Wave 2 Mattel DC Legacy Collection Preorders",
+   "url": "https://toyhabits.com/infinite-crisis-mongul-build-a-figure-wave-2-mattel-dc-legacy-collection-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T19:17:00+00:00"
+  },
+  {
+   "title": "The Flash and Reverse-Flash Two-Pack Mattel DC Total Justice Legacy Collection Target Exclusive Preorder",
+   "url": "https://toyhabits.com/the-flash-and-reverse-flash-two-pack-mattel-dc-total-justice-legacy-collection-target-exclusive-preorder/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T19:16:00+00:00"
+  },
+  {
+   "title": "Mattel DC Ultimate Edition The Killing Joke The Joker & Batman Preorders",
+   "url": "https://toyhabits.com/mattel-dc-ultimate-edition-the-killing-joke-the-joker-batman-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-01T19:16:00+00:00"
+  },
+  {
+   "title": "Mattel DC Figures Pre-Orders For January 1st, 2027",
+   "url": "https://toyhypeusa.com/2027/01/01/mattel-dc-figures-pre-orders-for-january-1st-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-dc-figures-pre-orders-for-january-1st-2027",
+   "source": "Toy Hype USA",
+   "iso": "2027-01-01T19:03:39+00:00"
   },
   {
    "title": "Mattel DC Figures Pre-Orders For January 1st, 2026",
@@ -43,12 +121,6 @@
    "iso": "2027-01-01T17:22:10+00:00"
   },
   {
-   "title": "Justice League Unlimited Mattel DC Legacy Collection Wave 1 Preorders",
-   "url": "https://toyhabits.com/justice-league-unlimited-mattel-dc-legacy-collection-wave-1-preorders/",
-   "source": "Toy Habits",
-   "iso": "2027-01-01T17:18:59+00:00"
-  },
-  {
    "title": "Mattel Masters of the Universe Chronicles Goat Man Deluxe (2026 Movie) Figure Pre-Orders",
    "url": "https://toyhypeusa.com/2027/01/01/mattel-motu-chronicles-goat-man-deluxe-2026-movie-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=mattel-motu-chronicles-goat-man-deluxe-2026-movie-figure-pre-orders",
    "source": "Toy Hype USA",
@@ -59,12 +131,6 @@
    "url": "https://toyhabits.com/superman-with-krypto-and-peacemaker-with-eagly-mattel-dc-ultimate-edition-preorders/",
    "source": "Toy Habits",
    "iso": "2027-01-01T17:00:05+00:00"
-  },
-  {
-   "title": "Infinite Crisis Mongul Build-A-Figure Wave 2 Mattel DC Legacy Collection Preorders",
-   "url": "https://toyhabits.com/infinite-crisis-mongul-build-a-figure-wave-2-mattel-dc-legacy-collection-preorders/",
-   "source": "Toy Habits",
-   "iso": "2027-01-01T16:47:38+00:00"
   },
   {
    "title": "Mattel WWE Greatest Hits Elite Collection & Ultimate Edition 35 Figures Pre-Orders For January 1st, 2027",
@@ -215,149 +281,83 @@
    "url": "https://toyhabits.com/battle-armor-skeletor-motu-origins-sketch-book-series-in-hand-images/",
    "source": "Toy Habits",
    "iso": "2026-12-30T22:37:57+00:00"
-  },
-  {
-   "title": "Mattel Brings Derpy Tiger to Their 6\" KPop Demon Hunters Figure Line",
-   "url": "https://bleedingcool.com/collectibles/mattel-brings-derpy-tiger-to-their-6-kpop-demon-hunters-figure-line/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-30T18:22:08+00:00"
-  },
-  {
-   "title": "Super7 ThunderCats Hammerhand Cartoon First Appearance Preorder",
-   "url": "https://toyhabits.com/super7-thundercats-hammerhand-cartoon-first-appearance-preorder/",
-   "source": "Toy Habits",
-   "iso": "2026-12-30T17:38:36+00:00"
-  },
-  {
-   "title": "Four Horsemen Studios Reveals Infinite Legions Manglord with Mordle",
-   "url": "https://bleedingcool.com/collectibles/four-horsemen-studios-reveals-infinite-legions-manglord-with-mordle/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-30T17:23:08+00:00"
-  },
-  {
-   "title": "Super7 ThunderCats Ultimates! Hammerhand (Cartoon First Appearance) Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/30/super7-thundercats-ultimates-hammerhand-cartoon-first-appearance-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=super7-thundercats-ultimates-hammerhand-cartoon-first-appearance-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-30T17:21:48+00:00"
-  },
-  {
-   "title": "Beast Kingdom DC Comics Absolute Batman DAH-186 Dynamic 8ction Heroes Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/30/beast-kingdom-dc-comics-absolute-batman-dah-186-dynamic-8ction-heroes-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=beast-kingdom-dc-comics-absolute-batman-dah-186-dynamic-8ction-heroes-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-30T16:52:56+00:00"
-  },
-  {
-   "title": "Hasbro Transformers: Age of the Primes Cybershark Figure Available Now (Updated 7:20 PM EST)",
-   "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-age-of-the-primes-cybershark-figure-available-now/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-age-of-the-primes-cybershark-figure-available-now",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-30T16:27:25+00:00"
-  },
-  {
-   "title": "Super7 Debuts Invincible Mark Grayson (Black & Blue Shirt) DX Figure",
-   "url": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-30T16:23:08+00:00"
-  },
-  {
-   "title": "Atom Eve Joins the Fight with Super7's Newest Invincible DX Figure",
-   "url": "https://bleedingcool.com/collectibles/atom-eve-joins-the-fight-with-super7s-newest-invincible-dx-figure/",
-   "source": "Bleeding Cool",
-   "iso": "2026-12-30T15:22:07+00:00"
-  },
-  {
-   "title": "Mattel Kicks Off 2027 With DC Collector Launch Livestream and Toy Habits NYCC Coverage",
-   "url": "https://toyhabits.com/mattel-kicks-off-2027-with-dc-collector-launch-livestream-and-toy-habits-nycc-coverage/",
-   "source": "Toy Habits",
-   "iso": "2026-12-30T14:16:55+00:00"
-  },
-  {
-   "title": "Carbotix Voltron Precision Masterpiece by Blitzway",
-   "url": "https://www.toyark.com/2026/12/30/carbotix-voltron-precision-masterpiece-by-blitzway-604198",
-   "source": "The Toyark",
-   "iso": "2026-12-30T13:08:27+00:00"
-  },
-  {
-   "title": "Blitzway – Voltron: Defender of the Universe Carbotix Precision Masterpiece Mini Voltron Figure Pre-Orders",
-   "url": "https://toyhypeusa.com/2026/12/30/blitzway-voltron-defender-of-the-universe-carbotix-precision-masterpiece-mini-voltron-figure-pre-orders/?utm_source=rss&utm_medium=rss&utm_campaign=blitzway-voltron-defender-of-the-universe-carbotix-precision-masterpiece-mini-voltron-figure-pre-orders",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-30T13:00:27+00:00"
   }
  ],
  "trends": {
-  "updatedISO": "2027-01-01T17:32:45+00:00",
+  "updatedISO": "2027-01-02T06:37:55+00:00",
   "window": "7 dagen tegen de 28 daarvoor",
   "rows": [
    {
     "label": "Marvel Legends",
     "article": "Marvel_Legends",
-    "perDay": 116,
-    "change": 51
+    "perDay": 114,
+    "change": 47
    },
    {
     "label": "Masters of the Universe",
     "article": "Masters_of_the_Universe",
-    "perDay": 518,
-    "change": 13
-   },
-   {
-    "label": "TMNT",
-    "article": "Teenage_Mutant_Ninja_Turtles",
-    "perDay": 2028,
-    "change": 8
-   },
-   {
-    "label": "Avengers: Doomsday",
-    "article": "Avengers:_Doomsday",
-    "perDay": 405232,
-    "change": 7
+    "perDay": 523,
+    "change": 14
    },
    {
     "label": "McFarlane Toys",
     "article": "McFarlane_Toys",
-    "perDay": 72,
-    "change": 6
+    "perDay": 76,
+    "change": 12
+   },
+   {
+    "label": "TMNT",
+    "article": "Teenage_Mutant_Ninja_Turtles",
+    "perDay": 2032,
+    "change": 8
    },
    {
     "label": "He-Man",
     "article": "He-Man",
-    "perDay": 706,
-    "change": 2
+    "perDay": 705,
+    "change": 3
    },
    {
     "label": "G.I. Joe",
     "article": "G.I._Joe",
-    "perDay": 522,
-    "change": 2
+    "perDay": 520,
+    "change": 1
    },
    {
-    "label": "Power Rangers",
-    "article": "Power_Rangers",
-    "perDay": 1727,
-    "change": -12
+    "label": "Avengers: Doomsday",
+    "article": "Avengers:_Doomsday",
+    "perDay": 372837,
+    "change": -5
    },
    {
     "label": "Actiefiguren",
     "article": "Action_figure",
-    "perDay": 120,
-    "change": -12
+    "perDay": 121,
+    "change": -10
+   },
+   {
+    "label": "Power Rangers",
+    "article": "Power_Rangers",
+    "perDay": 1748,
+    "change": -11
    },
    {
     "label": "Kaiju",
     "article": "Kaiju",
-    "perDay": 754,
-    "change": -20
+    "perDay": 772,
+    "change": -17
    },
    {
     "label": "Godzilla",
     "article": "Godzilla",
-    "perDay": 1954,
-    "change": -28
+    "perDay": 1985,
+    "change": -26
    },
    {
     "label": "Transformers",
     "article": "Transformers_(franchise)",
     "perDay": 2,
-    "change": -65
+    "change": -62
    }
   ],
   "missed": []
