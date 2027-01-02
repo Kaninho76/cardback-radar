@@ -1,17 +1,29 @@
 {
- "updatedISO": "2027-01-02T06:37:55+00:00",
+ "updatedISO": "2027-01-02T14:36:51+00:00",
  "sourcesOk": [
   "Toy Hype USA",
   "Bleeding Cool",
   "Marvel Toy News",
+  "The Toyark",
   "Toy Habits",
   "Action Figure Insider"
  ],
  "sourcesFailed": [
-  "The Toyark: HTTP 403",
   "The Fwoosh: HTTP 500"
  ],
  "items": [
+  {
+   "title": "Justice League Unlimited Mattel DC Legacy Collection Wave 2 Walmart Exclusive Preorders",
+   "url": "https://toyhabits.com/justice-league-unlimited-mattel-dc-legacy-collection-wave-2-walmart-exclusive-preorders/",
+   "source": "Toy Habits",
+   "iso": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "title": "Infinite Legions: Manglors Pre-Orders Are Live",
+   "url": "https://www.toyark.com/2027/01/01/infinite-legions-manglors-pre-orders-are-live-604738",
+   "source": "The Toyark",
+   "iso": "2027-01-02T02:49:36+00:00"
+  },
   {
    "title": "Sky Sled MOTU Chronicles Official Images and Details",
    "url": "https://toyhabits.com/sky-sled-motu-chronicles-official-images-and-details/",
@@ -43,6 +55,12 @@
    "iso": "2027-01-01T21:39:09+00:00"
   },
   {
+   "title": "DC Legacy In Hand Shots – Our Pics from NYCC 2026 Finally",
+   "url": "https://www.toyark.com/2027/01/01/dc-legacy-in-hand-shots-our-pics-from-nycc-2026-finally-604549",
+   "source": "The Toyark",
+   "iso": "2027-01-01T20:52:37+00:00"
+  },
+  {
    "title": "Mattel DC All In Legacy Collection Wave 2 Preorders",
    "url": "https://toyhabits.com/mattel-dc-all-in-legacy-collection-wave-2-preorders/",
    "source": "Toy Habits",
@@ -65,6 +83,12 @@
    "url": "https://bleedingcool.com/collectibles/backyard-sports-icon-pablo-sanchez-comes-to-super7-with-new-diorama/",
    "source": "Bleeding Cool",
    "iso": "2027-01-01T19:52:09+00:00"
+  },
+  {
+   "title": "Mattel DC Legacy Officially Revealed, Livestream Recap",
+   "url": "https://www.toyark.com/2027/01/01/mattel-dc-legacy-officially-revealed-livestream-recap-604232",
+   "source": "The Toyark",
+   "iso": "2027-01-01T19:29:36+00:00"
   },
   {
    "title": "Mattel DC Super Powers Legacy Collection Target Exclusive Preorders",
@@ -257,30 +281,6 @@
    "url": "https://www.toyark.com/2026/12/31/thundercats-super7-ultimates-first-appearance-hammerhand-604227",
    "source": "The Toyark",
    "iso": "2026-12-31T12:41:50+00:00"
-  },
-  {
-   "title": "SPONSOR NEWS – BBTS News — Naughty or Nice, Street Fighter, S.H.Figuarts, Godzilla, John Wick & More! New Pre-orders & Arrivals",
-   "url": "https://www.actionfigureinsider.com/sponsor-news-bbts-news-naughty-or-nice-street-fighter-s-h-figuarts-godzilla-john-wick-more-new-pre-orders-arrivals/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-31T12:00:10+00:00"
-  },
-  {
-   "title": "AFI Flashback: Mattel DC Universe Classics Commercial #1",
-   "url": "https://www.actionfigureinsider.com/afi-flashback-mattel-dc-universe-classics-commercial-1/",
-   "source": "Action Figure Insider",
-   "iso": "2026-12-31T05:56:22+00:00"
-  },
-  {
-   "title": "Hasbro Transformers Studio Series ’86 Soundwave Figure Update",
-   "url": "https://toyhypeusa.com/2026/12/30/hasbro-transformers-studio-series-86-soundwave-figure-update/?utm_source=rss&utm_medium=rss&utm_campaign=hasbro-transformers-studio-series-86-soundwave-figure-update",
-   "source": "Toy Hype USA",
-   "iso": "2026-12-31T00:07:22+00:00"
-  },
-  {
-   "title": "Battle Armor Skeletor MOTU Origins Sketch Book Series In-Hand Images",
-   "url": "https://toyhabits.com/battle-armor-skeletor-motu-origins-sketch-book-series-in-hand-images/",
-   "source": "Toy Habits",
-   "iso": "2026-12-30T22:37:57+00:00"
   }
  ],
  "trends": {
